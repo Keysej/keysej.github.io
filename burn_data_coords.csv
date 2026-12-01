@@ -1,0 +1,636 @@
+STATE_FULL,STATE,COUNTY,ADDRESS,CITY,ZIP_CODE,AHA_ID,HOSPITAL_NAME,TOTAL_BEDS,BURN_BEDS,TRAUMA_ADULT,TRAUMA_PEDS,BURN_ADULT,BURN_PEDS,ACS_VERIFIED,ADULT_TRAUMA_L1,ADULT_TRAUMA_L2,PEDS_TRAUMA_L1,PEDS_TRAUMA_L2,ABA_VERIFIED,TC_STATE_DESIGNATED,BC_STATE_DESIGNATED,PHONE,LAT,LONG
+Alaska,AK,Anchorage,4315 Diplomacy Dr,Anchorage,99508,6940010,Alaska Native Medical Center,173,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(907) 563-2662,61.181937924928,-149.802878332413
+Alaska,AK,Anchorage,3200 Providence Dr,Anchorage,99508,6940020,Providence Alaska Medical Center/Children's Hospital at Providence,401,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(907) 562-2211,61.18978905174,-149.818933193942
+Alabama,AL,Houston,1108 Ross Clark Cir,Dothan,36301,6530373,Southeast Alabama Medical Center,387,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(334) 793-8111,31.21566695385,-85.361446991439
+Alabama,AL,Jefferson,619 19th St S,Birmingham,35233,6530304,University of Alabama at Birmingham Hospital (UAB Burn Center),1157,28,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,No,(205) 934-3411,33.506123544499,-86.801832411474
+Alabama,AL,Jefferson,1600 7th Ave South,Birmingham,35233,6530170,Children's of Alabama (Children's of Alabama Burn Center),351,6,NA,1,NA,1,No,NA,NA,1,NA,No,Yes,No,(205) 638-9100,33.503291552895,-86.805431878469
+Alabama,AL,Madison,101 Sivley Rd,Huntsville,35801,6530510,Huntsville Hospital,958,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(256) 265-1000,34.71988568333333,-86.58277086666666
+Alabama,AL,Mobile,2451 University Hospital Dr,Mobile,36617,6530600,USA Health University Hospital (Arnold Luterman Regional Burn Center),214,18,1,NA,1,NA,No,1,NA,NA,NA,No,Yes,No,(251) 471-7000,30.7069585,-88.0984305
+Alabama,AL,Montgomery,2105 E South Blvd,Montgomery,36116,6530705,Baptist Medical Center South,492,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(334) 288-2100,32.327205950032,-86.276086661145
+Arizona,AZ,Coconino,1200 N Beaver St,Flagstaff,86001,6860021,Flagstaff Medical Center,268,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(928) 779-3366,35.209019184048,-111.64495601816
+Arizona,AZ,Maricopa,1955 W Frye Rd,Chandler,85224,6860028,Chandler Regional Medical Center,338,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(480) 728-3000,33.298629847839,-111.875146913505
+Arizona,AZ,Maricopa,5555 W Thunderbird Rd,Glendale,85306,6860013,Banner Thunderbird Medical Center,595,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(602) 865-5555,33.61069571253,-112.180385769279
+Arizona,AZ,Maricopa,13677 W McDowell Rd,Goodyear,85395,6860027,Abrazo West Campus,188,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(623) 882-1500,33.464309100356,-112.353649461631
+Arizona,AZ,Maricopa,1400 S Dobson Rd,Mesa,85202,6860016,Banner Desert Medical Center/Banner Children's at Desert,605,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(480) 412-3000,33.389226932668,-111.874724560295
+Arizona,AZ,Maricopa,1111 E McDowell Rd,Phoenix,85006,6860250,Banner University Medical Center - Phoenix,698,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(602) 239-2000,33.465654584123,-112.059490480802
+Arizona,AZ,Maricopa,350 W Thomas Rd,Phoenix,85013,6860280,St. Joseph's Hospital and Medical Center,594,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(602) 406-3000,33.480364599256,-112.078610647569
+Arizona,AZ,Maricopa,19829 North 27th Ave,Phoenix,85027,6860325,HonorHealth Deer Valley Medical Center,204,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(623) 879-6100,33.665998315487,-112.117172090931
+Arizona,AZ,Maricopa,250 E Dunlap Ave,Phoenix,85020,6860253,HonorHealth John C. Lincoln Medical Center,262,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(602) 943-2381,33.567811162213,-112.071145243641
+Arizona,AZ,Maricopa,1919 E Thomas Rd,Phoenix,85016,6860210,Phoenix Children's Hospital,403,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(602) 933-1000,33.480191901597,-112.041885407635
+Arizona,AZ,Maricopa,2601 E Roosevelt St,Phoenix,85008,6860255,Valleywise Health (Arizona Burn Center),544,45,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,No,(602) 344-5011,33.458499583298,-112.024990313728
+Arizona,AZ,Maricopa,7400 E Osborn Rd,Scottsdale,85251,6860376,HonorHealth Scottsdale Osborn Medical Center,341,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(480) 882-4000,33.487710123194,-111.923838080976
+Arizona,AZ,Pima,1501 N Campbell Ave,Tucson,85719,6860516,Banner University Medical Center - Tucson (Burn Unit at Banner),584,35,1,1,1,1,Yes,1,NA,NA,1,No,Yes,No,(520) 694-0111,32.208523522822,-110.943495162472
+Arizona,AZ,Pima,350 N Wilmot Rd,Tucson,85718,6860460,Carondelet St. Joseph's Hospital,486,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(520) 873-3000,32.225791175352,-110.857860921609
+Arkansas,AR,Garland,300 Werner St,Hot Springs,71913,6710300,CHI St. Vincent Hospital Hot Springs,254,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(501) 622-1000,34.466090343114,-93.066970530967
+Arkansas,AR,Pulaski,1 Children's Way,Little Rock,72202,6710340,Arkansas Children's Hospital (Arkansas Children's Hospital Burn Center),336,10,NA,1,1,1,Yes,NA,NA,1,NA,No,Yes,No,(501) 364-1323,34.743475492882,-92.291528722195
+Arkansas,AR,Pulaski,4301 W Markham St,Little Rock,72205,6710440,UAMS Medical Center,522,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(501) 686-7000,34.751480553129,-92.319954476248
+Arkansas,AR,Pulaski,9601 Baptist Health Dr,Little Rock,72205,6710335,Baptist Health Medical Center,740,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(501) 202-2000,34.74440523333333,-92.38175413333333
+Arkansas,AR,Pulaski,2 St Vincent Circle,Little Rock,72205,6710400,CHI St. Vincent Infirmary,600,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(501) 552-3000,34.75013165,-92.33858384999999
+Arkansas,AR,Washington,3215 N Northhills Blvd,Fayetteville,72703,6710195,Washington Regional Medical Center,342,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(479) 463-1000,36.108016874924,-94.155844324747
+California,CA,Alameda,1411 East 31st St,Oakland,94602,6930275,Highland Hospital,438,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(510) 437-4800,37.799540339877,-122.233171735208
+California,CA,Alameda,20103 Lake Chabot Rd,Castro Valley,94546,6930133,Sutter Health Eden Medical Center,122,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(510) 537-1234,37.697909972881,-122.08730923439
+California,CA,Alameda,747 52nd St,Oakland,94609,6932180,UCSF Benioff Children's Hospital Oakland,191,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(510) 428-3000,37.837261575478,-122.26819140968
+California,CA,Butte,1531 Esplanade,Chico,95926,6930096,Enloe Medical Center,229,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(530) 332-7300,39.742372897516,-121.849011694114
+California,CA,Contra Costa,1601 Ygnacio Valley Rd,Walnut Creek,94598,6933853,"John Muir Medical Center, Walnut Creek",420,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(925) 939-3000,37.913821588233,-122.042732849994
+California,CA,Fresno,2823 Fresno St,Fresno,93721,6930790,Community Regional Medical Center (Leon S. Peters Burn Center),852,10,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,Yes,(559) 459-6000,36.742584242407,-119.783004663354
+California,CA,Kern,420 34th St,Bakersfield,93301,6930079,The Grossman Burn Center at Bakersfield Memorial Hospital,372,7,NA,NA,1,1,NA,NA,NA,NA,NA,Yes,NA,Yes,(661) 323-2876,35.390528254267,-119.006570002966
+California,CA,Los Angeles,1600 West Avenue J,Lancaster,93534,6931178,Antelope Valley Hospital,368,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(661) 949-5000,34.689285773587,-118.159603954946
+California,CA,Los Angeles,8700 Beverly Blvd,West Hollywood,90048,6930444,Cedar-Sinai Medical Center,889,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(310) 423-5000,34.076790853421,-118.381790961414
+California,CA,Los Angeles,4650 Sunset Blvd,Los Angeles,90027,6931470,Children's Hospital Los Angeles,379,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(323) 660-2450,34.098098260622,-118.29068926834
+California,CA,Los Angeles,1798 North Garey Ave,Pomona,91767,6932450,Pomona Valley Hospital Medical Center,412,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(909) 865-9500,34.077841798755,-117.752279711741
+California,CA,Los Angeles,3630 East Imperial Hwy,Lynwood,90262,6931790,St. Francis Medical Center Lynwood,323,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(310) 900-8900,33.929849171047,-118.203120063154
+California,CA,Los Angeles,15031 Rinaldi St,Mission Hills,91345,6932860,Providence Holy Cross Medical Center,377,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(818) 365-8051,34.279060148093,-118.459666763252
+California,CA,Los Angeles,757 Westwood Plaza,Los Angeles,90095,6931755,Ronald Reagan UCLA Medical Center,445,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(310) 825-9111,34.0659133773,-118.445274552421
+California,CA,Los Angeles,7300 Medical Center Dr,West Hills,91307,6930379,The Grossman Burn Center at West Hills Hospital & Medical Center,225,8,NA,NA,1,NA,NA,NA,NA,NA,NA,Yes,NA,Yes,(818) 676-4177,34.20240180105,-118.629391549143
+California,CA,Los Angeles,3330 Lomita Blvd,Torrance,90505,6933679,Torrance Memorial Burn Center,436,12,NA,NA,1,1,NA,NA,NA,NA,NA,Yes,NA,Yes,(310) 517-4622,33.812451986962,-118.343400694767
+California,CA,Los Angeles,1401 S Grand Ave,Los Angeles,90015,6931440,California Hospital Medical Center,318,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(213) 748-2411,34.037170904257,-118.265476981911
+California,CA,Los Angeles,18300 Roscoe Blvd,Northridge,91335,6932118,Northridge Hospital Medical Center,394,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(818) 885-8500,34.220735735315,-118.531779172388
+California,CA,Los Angeles,1000 W Carson St,Torrance,90502,6933683,Harbor-UCLA Medical Center,453,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(310)222-2345,33.831530526287,-118.292135633801
+California,CA,Los Angeles,23845 McBean Pkwy,Valencia,91355,6933488,Henry Mayo Newhall Hospital,238,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(661) 200-2000,34.3982335,-118.5530872
+California,CA,Los Angeles,100 W California Blvd,Pasadena,91105,6932350,Huntington Hospital,619,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(626) 397-5000,34.135704833991,-118.15403359909
+California,CA,Los Angeles,1200 N State St,Los Angeles,90033,6931580,LAC + USC Medical Center (LAC + USC Regional Burn Center),538,20,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,Yes,(323) 409-1000,34.058196967974,-118.209822801633
+California,CA,Los Angeles,2801 Atlantic Ave,Long Beach,90806,6931370,Long Beach Medical Center,412,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(562) 933-2000,33.807778331211,-118.185078940615
+California,CA,Los Angeles,1050 Linden Ave,Long Beach,90813,6931360,St. Mary Medical Center Long Beach,307,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(562) 491-9000,33.7801737,-118.1865777
+California,CA,Madera,9300 Valley Children's Place,Madera,93636,6930814,Valley Children's Healthcare,208,NA,NA,1,NA,NA,Yes,NA,NA,NA,1,NA,Yes,NA,(559) 353-3000,36.88362102689,-119.80644571357401
+California,CA,Monterey,1441 Constitution Blvd,Salinas,93906,6932720,Natividad Medical Center,161,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(831) 647-7611,36.695644994192,-121.631009843206
+California,CA,Orange,27700 Medical Center Rd,Mission Viejo,92691,6931915,Providence Mission Hospital,275,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(949) 364-1400,33.562762389639,-117.667676989968
+California,CA,Orange,101 The City Dr South,Orange,92868,6932290,UC Irvine Health (UCI Regional Burn Center),418,8,1,1,1,1,Yes,1,NA,NA,1,Yes,Yes,Yes,(714) 456-6011,33.788864195557,-117.890750880489
+California,CA,Orange,1201 West La Veta Ave,Orange,92868,6932287,Children's Hospital of Orange County,334,NA,NA,1,NA,NA,Yes,NA,NA,NA,1,NA,Yes,NA,(714) 997-3000,33.780382448849,-117.864943331897
+California,CA,Orange,1001 North Tustin Ave,Santa Ana,92705,6933377,Orange County Global Medical Center (Orange County Burn Center),282,7,1,NA,1,1,Yes,NA,1,NA,NA,No,Yes,Yes,(714) 953-3500,33.754025630443,-117.834142027309
+California,CA,Placer,1 Medical Plaza Dr,Roseville,95661,6932645,Sutter Roseville Medical Center,328,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(916) 781-1000,38.7662164,-121.2493273
+California,CA,Riverside,1150 N Indian Canyon Dr,Palm Springs,92262,6932325,Desert Regional Medical Center,367,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(760) 323-6511,33.838433337972,-116.545520038254
+California,CA,Riverside,4445 Magnolia Ave,Riverside,92501,6932585,HCA Riverside Community Hospital,373,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(951) 788-3000,33.976231399519,-117.378386215886
+California,CA,Riverside,36485 Inland Valley Rd,Wildomar,92595,6930640,Inland Valley Medical Center,122,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(951) 677-1111,33.591581658651,-117.236871472976
+California,CA,Riverside,26520 Cactus Avenue,Moreno Valley,92555,6930110,Riverside University Health System Medical Center,439,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(951) 486-4000,33.910175268526,-117.197516582104
+California,CA,Sacramento,6501 Coyle Ave,Carmichael,95608,6930037,Mercy San Juan Medical Center,370,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(916) 537-5000,38.668057194723,-121.313897524161
+California,CA,Sacramento,6600 Bruceville Rd,Sacramento,95823,6932673,Kaiser Permanente South Sacramento Medical Center,241,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(916) 688-2430,38.472001619027,-121.422541718101
+California,CA,Sacramento,2315 Stockton Blvd,Sacramento,95817,6932680,UC Davis Medical Center (UC Davis Regional Burn Center),634,12,1,1,1,NA,Yes,1,NA,1,NA,Yes,Yes,Yes,(916) 734-2011,38.55387073076,-121.456943067167
+California,CA,Sacramento,2425 Stockton Blvd,Sacramento,95817,6933080,Shriners Burn Center at Shriners Hospitals for Children - Nothern California,80,10,NA,NA,NA,1,NA,NA,NA,NA,NA,Yes,NA,Yes,(916) 453-2000,38.552853920207,-121.456124548783
+California,CA,San Bernardino,400 N  Pepper Ave,Colton,92324,6932770,Arrowhead Regional Medical Center (Edward G. Hirschman Burn Center),456,14,1,NA,1,1,Yes,NA,1,NA,NA,No,Yes,Yes,(909) 580-1000,34.075519386758,-117.352853789227
+California,CA,San Bernardino,11234 Anderson St,Loma Linda,92354,6930053,Loma Linda University Medical Center/Loma Linda University Children's Hospital,533,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(909) 558-4000,34.049923287677,-117.261201132
+California,CA,San Diego,2185 West Citracado Pkwy,Escondido,92029,6930660,Palomar Medical Center Escondido,288,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(760) 739-3000,33.122797063288,-117.118622308116
+California,CA,San Diego,3020 Children's Way,San Diego,92123,6932775,Rady Children's Hospital - San Diego,326,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(858) 576-1700,32.798656839167,-117.150863491705
+California,CA,San Diego,9888 Genessee Ave,La Jolla,92037,6931130,Scripps Memorial Hospital,426,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(858) 626-4123,32.885059356536,-117.222681586776
+California,CA,San Diego,4077 5th Ave,San Diego,92103,6932810,Scripps Mercy Hospital,392,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(619) 294-8111,32.751295530612,-117.161068318309
+California,CA,San Diego,7901 Frost St,San Diego,92123,6932785,Sharp Memorial Hospital,459,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(858) 939-3400,32.800200855079,-117.15528180062
+California,CA,San Diego,200 W Arbor Dr,San Diego,92103,6932820,UC San Diego Medical Center (UCSD Regional Burn Center),723,8,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,Yes,(619) 543-6222,32.753806885101,-117.16555134175
+California,CA,San Francisco,1001 Potrero Ave,San Francisco,94110,6933060,Zuckerberg San Francisco General Hospital,297,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(628) 206-8000,37.756112373214,-122.40655992179
+California,CA,San Francisco,900 Hyde St,San Francisco,94109,6933020,Bothin Burn Center at St. Francis Memorial Hospital,239,16,NA,NA,1,1,NA,NA,NA,NA,NA,Yes,NA,Yes,(415) 353-6000,37.789179734734,-122.416954738275
+California,CA,San Joaquin,500 West Hospital Rd,French Camp,95231,6930780,San Joaquin General Hospital,110,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(209) 468-6000,37.886602456464,-121.284565705169
+California,CA,Santa Clara,300 Pasteur Dr,Palo Alto,94305,6932330,Stanford Health Care/Lucile Packard Children's Hospital Stanford,602,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(650) 723-4000,37.433392211925,-122.17648182755
+California,CA,Santa Barbara,400 W Pueblo St,Santa Barbara,93105,6933375,Santa Barbara Cottage Hospital,430,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(805) 682-7111,34.429426922247,-119.723188567399
+California,CA,Santa Clara,751 South Bascom Ave,San Jose,95128,6933240,Santa Clara Valley Medical Center (Santa Clara Valley Medical Center Regional Burn Center),481,8,1,1,1,1,Yes,1,NA,NA,1,Yes,Yes,Yes,(408) 885-5000,37.316346146875,-121.931910453208
+California,CA,Santa Clara,225 N Jackson Ave,San Jose,95116,6933199,HCA Regional Medical Center,247,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(408) 259-5000,37.363387720141,-121.848399282458
+California,CA,Shasta,2175 Rosaline Ave,Redding,96001,6932520,Mercy Medical Center Redding,260,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(530) 225-6000,40.572615680678,-122.396232684263
+California,CA,Solano,1 Quality Dr,Vacaville,95688,6930422,Kaiser Permanente Vacaville Medical Center,144,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(707) 624-4000,38.3881715,-121.9381007
+California,CA,Solano,1200 B. Gale Wilson Blvd,Fairfield,94533,6930403,NorthBay Medical Center,190,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(707) 646-5000,38.2621317,-122.0477768
+California,CA,Sonoma,1165 Montgomery Dr,Santa Rosa,95405,6930109,Santa Rosa Memorial Hospital,283,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(707) 522-4304,38.442882682139,-122.702107604969
+California,CA,Stanislaus,1441 Florida Ave,Modesto,95350,6930016,Doctors Medical Center,461,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(209) 578-1211,37.664989056693,-120.996283670051
+California,CA,Stanislaus,1700 Coffee Rd,Modesto,95355,6931929,Memorial Medical Center,220,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(209) 526-4500,37.66854922583,-120.97561076860799
+California,CA,Ventura,300 Hillmont Ave,Ventura,93003,6933820,Ventura County Medical Center,214,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(805) 652-6000,34.277936836143,-119.253992558146
+California,CA,Ventura,215 West Janss Rd,Thousand Oaks,91360,6933672,Los Robles Hospital and Medical Center,382,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(805)370-4421,34.206505348736,-118.882617150117
+Colorado,CO,Adams,13123 East 16th Ave,Aurora,80045,6840280,Children's Hospital Colorado (Children's Hospital Colorado Burn Center),434,3,NA,1,NA,1,Yes,NA,NA,1,NA,No,Yes,No,(720) 777-1234,39.741348082979,-104.836909550777
+Colorado,CO,Adams,12605 E 16th Ave,Aurora,80045,6840430,University of Colorado Hospital (Burn & Frostbite Center at UCHealth),825,19,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,No,(720) 848-0000,39.741422007578,-104.842052672788
+Colorado,CO,Adams,9191 Grant St,Thornton,80229,6840458,North Suburban Medical Center,147,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(303) 451-7800,39.86408981718,-104.984523593245
+Colorado,CO,Arapahoe,501 E Hampden Ave,Englewood,80113,6840530,Swedish Medical Center (Burn and Reconstructive Centers of Colorado),389,20,1,NA,1,1,Yes,1,NA,NA,NA,No,Yes,No,(303) 788-5000,39.653197206878,-104.980336239563
+Colorado,CO,Arapahoe,1501 South Potomac St,Aurora,80012,6840014,Medical Center of Aurora,346,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(303) 695-2600,39.689533878199,-104.83122558435
+Colorado,CO,Arapahoe,7700 S Broadway St,Littleton,80122,6840805,Littleton Adventist Hospital,231,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(303) 730-8900,39.577524912187,-104.988313633014
+Colorado,CO,Boulder,200 Exempla Circle,Lafayette,80026,6840021,Good Samaritan Medical Center,234,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(303) 689-4000,39.972319407437,-105.088506207003
+Colorado,CO,Boulder,4747 Arapahoe Ave,Boulder,80304,6840237,Boulder Community Foothills Hospital,157,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(720) 854-7000,40.014804526432,-105.23960904924
+Colorado,CO,Denver,777 Bannock St,Denver,80204,6840290,Denver Health Medical Center,525,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(303) 436-6000,39.728123021932,-104.990289327464
+Colorado,CO,Douglas,10101 Ridge Gale Pkwy,Lone Tree,80124,6840023,Sky Ridge Medical Center,284,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(720) 225-1000,39.528023428596,-104.872892029113
+Colorado,CO,Douglas,9395 Crown Crest Blvd,Parker,80138,6840022,Parker Adventist Hospital,163,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(303) 269-4000,39.549977550419,-104.770951042559
+Colorado,CO,El Paso,2222 N Nevada Ave,Colorado Springs,80907,6840145,Penrose Hospital,552,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(719) 776-5000,38.86550338,-104.82207374
+Colorado,CO,El Paso,1400 E Boulder St,Colorado Springs,80909,6840190,UCHealth Memorial Hospital,512,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(719) 365-5000,38.838875989637,-104.799340978176
+Colorado,CO,El Paso,4090 Briargate Pkwy,Colorado Springs,80920,6840104,Children's Hospital of Colorado at Memorial,115,NA,NA,1,NA,NA,Yes,NA,NA,NA,1,NA,Yes,NA,(719) 305-1234,38.9686025,-104.7544967
+Colorado,CO,Jefferson,11600 W 2nd Pl,Lakewood,80228,6840385,St. Anthony Hospital,237,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(720) 321-0000,39.717936335691,-105.127549175051
+Colorado,CO,Jefferson,8300 W 38th Ave,Wheat Ridge,80033,6840012,Lutheran Medical Center,336,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(303) 425-4500,39.769289288128,-105.089725407981
+Colorado,CO,Larimer,2500 Rocky Mountain Ave,Loveland,80538,6840033,UCHealth Medical Center of the Rockies,166,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(970) 624-2500,40.4154198,-104.9974664
+Colorado,CO,Mesa,2635 N 7th St,Grand Junction,81501,6840625,St. Mary's Hospital and Medical Center,310,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(970) 298-2273,39.090593330976,-108.561544816944
+Colorado,CO,Weld,1801 16th St,Greeley,80631,6840650,North Colorado Medical Center (Western States Burn Center),369,10,1,NA,1,NA,Yes,NA,1,NA,NA,Yes,Yes,No,(970) 810-4121,40.4138542211405,-104.6801339773975
+Connecticut,CT,Fairfield,267 Grant St,Bridgeport,06610,6160002,Bridgeport Hospital (The Connecticut Burn Center),501,9,1,NA,1,NA,Yes,NA,1,NA,NA,Yes,Yes,Yes,(203) 384-3000,41.188841391218,-73.16569150231
+Connecticut,CT,Fairfield,24 Hospital Ave,Danbury,06810,6160100,Danbury Hospital,456,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(203) 739-7000,41.406170840493,-73.44600973779
+Connecticut,CT,Fairfield,34 Maple St,Norwalk,06856,6160530,Norwalk Hospital,366,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(203) 852-2000,41.112683033223,-73.424191105336
+Connecticut,CT,Fairfield,2800 Main St,Bridgeport,06606,6160010,St. Vincent's Medical Center,473,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(203) 576-6000,41.200142523796,-73.202549356771
+Connecticut,CT,Fairfield,1 Hospital Plz,Stamford,06904,6160009,Stamford Hospital,305,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(203) 276-1000,41.054988224551,-73.552327646665
+Connecticut,CT,Hartford,282 Washington St,Hartford,06106,6160450,Connecticut Children's Medical Center,185,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(860) 545-9000,41.754070463028,-72.682687036768
+Connecticut,CT,Hartford,80 Seymour St,Hartford,06102,6160003,Hartford Hospital,867,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(860) 545-9000,41.753898285654,-72.680679557458
+Connecticut,CT,Hartford,114 Woodland St,Hartford,06105,6160004,Saint Francis Hospital and Medical Center,617,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(860) 714-4000,41.774882341683,-72.699461816494
+Connecticut,CT,New Haven,56 Franklin St,Waterbury,06706,6160740,Saint Mary's Hospital,379,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(203) 709-6000,41.552785849922,-73.03669827666
+Connecticut,CT,New Haven,64 Robbins St,Waterbury,06708,6160750,Waterbury Hospital,357,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(203) 573-6000,41.558132486447,-73.060106767309
+Connecticut,CT,New Haven,20 York St,New Haven,06510,6160400,Yale-New Haven Hospital,1573,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(203) 688-4242,41.30334916715,-72.93614177983
+Connecticut,CT,New Haven,1450 Chapel St,New Haven,06511,6160410,Yale-New Haven Hospital-Saint Raphael,573,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(203) 789-3000,41.311117877221,-72.944065460122
+Delaware,DE,New Castle,4755 Ogletown-Stanton Rd,Newark,19713,6310120,ChristianaCare,1140,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(302) 733-1000,39.690996683779,-75.671382921671
+Delaware,DE,New Castle,1600 Rockland Rd,Wilmington,19803,6310110,Nemours Children's Hospital,137,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(302) 651-4200,39.788553268681,-75.566884585106
+District of Columbia,DC,District of Columbia,110 Irving St,Washington,20010,6330120,MedStar Washington Hospital Center (The Burn Center at MedStar Washington Hospital Center),926,10,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,Yes,(202) 877-7000,38.931118708734,-77.012565000222
+District of Columbia,DC,District of Columbia,900 23rd St,Washington,20037,6330140,George Washington University Hospital,371,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(202) 715-4000,38.900758510145,-77.050200823368
+District of Columbia,DC,District of Columbia,2041 Georgia Ave,Washington,20060,6330100,Howard University Hospital,300,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(202) 865-6100,38.918269998864,-77.021825068277
+District of Columbia,DC,District of Columbia,111 Michigan Ave,Washington,20010,6330030,Children's National Health System (Children's National Trauma and Burn Center),323,31,NA,1,NA,1,Yes,NA,NA,1,NA,No,Yes,Yes,(202) 476-5000,38.926327503583,-77.01246633165
+Florida,FL,Alachua,1600 SW Archer Rd,Gainesville,32610,6390283,UF Health Shands Hospital (UF Health Shands Burn Center),1162,27,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,Yes,(352) 265-0111,29.639538118411,-82.342643671529
+Florida,FL,Bay,615 N Bonita Ave,Panama City,32401,6390775,Ascension Sacred Heart Bay,202,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(850) 769-1511,30.159002519952,-85.647140636859
+Florida,FL,Brevard,1350 Hickory St,Melbourne,32901,6390530,Health First Holmes Regional Medical Center,514,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(321) 434-7000,28.087761584137,-80.613604280687
+Florida,FL,Broward,3501 Johnson St,Hollywood,33021,6390295,Memorial Regional Hospital/Joe DiMaggio Children's Hospital,797,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(954) 987-2000,26.018311357354,-80.179925936171
+Florida,FL,Broward,1600 S Andrews Ave,Fort Lauderdale,33316,6390210,Broward Health Medical Center,716,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(954) 355-4400,26.101897504626,-80.142296477601
+Florida,FL,Broward,201 E Sample Rd,Pompano Beach,33064,6390849,Broward Health North,331,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(954) 941-8300,26.275208570752,-80.120650986023
+Florida,FL,Clay,2001 Kingsley Ave,Orange Park,32073,6390700,Orange Park Medical Center,365,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(904) 639-8500,30.16496287534,-81.735972410209
+Florida,FL,Duval,655 W 8th St,Jacksonville,32209,6390082,Shands Jacksonville Medical Center,695,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(904) 244-0411,30.34675823824,-81.664326965339
+Florida,FL,Duval,800 Prudential Dr,Jacksonville,32207,6390134,Wolfson Children's Hospital,216,NA,NA,1,NA,NA,No,NA,NA,1,NA,NA,Yes,NA,(904) 202-8000,30.316221753217,-81.664349952477
+Florida,FL,Escambia,1000 W Moreno St,Pensacola,32501,6390792,Baptist Hospital,264,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(850) 434-4011,30.428715686975,-87.231239123579
+Florida,FL,Escambia,5151 N Ninth Ave,Pensacola,32504,6390830,Ascension Sacred Heart Pensacola,566,NA,1,1,NA,NA,No,NA,1,NA,1,NA,Yes,NA,(850) 416-7000,30.474217360308,-87.21180460606
+Florida,FL,Hillsborough,1 Tampa General Circle,Tampa,33606,6391060,Tampa General Hospital (Tampa General Hospital Regional Burn Center),1041,18,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,Yes,(813) 844-7000,27.9372303,-82.45826115
+Florida,FL,Hillsborough,3001 Martin Luther King Jr. Blvd,Tampa,33607,6390053,St. Joseph's Hospital,774,NA,1,1,NA,NA,No,NA,1,NA,1,NA,Yes,NA,(813) 870-4000,27.981394681436,-82.491009821703
+Florida,FL,Lee,2776 Cleveland Ave,Fort Myers,33901,6390240,Lee Memorial Hospital,414,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(239) 343-2000,26.626658193834,-81.872421677661
+Florida,FL,Leon,1300 Miccosukee Rd,Tallahassee,32308,6391030,Tallahassee Memorial HealthCare,772,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(850) 431-1155,30.455585797165,-84.262392079909
+Florida,FL,Manatee,2020 59th St West,Bradenton,34209,6390055,Blake Medical Center (Burn Center at Blake Medical Center),383,12,1,NA,1,NA,Yes,NA,1,NA,NA,No,Yes,Yes,(941) 792-6611,27.48194413619,-82.620533193736
+Florida,FL,Marion,1431 SW 1st Ave,Ocala,34471,6390680,Ocala Regional Medical Center,288,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(352) 401-1000,29.175172676004,-82.137807909607
+Florida,FL,Miami-Dade,11750 Bird Rd,Miami,33175,6390515,Kendall Regional Medical Center (Burn and Reconstructive Centers of FL),447,18,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,Yes,(305) 223-3000,25.73143705,-80.385966075
+Florida,FL,Miami-Dade,1611 NW 12th Ave,Miami,33136,6390570,Jackson Memorial Hospital (Miami Burn Center),1550,NA,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,Yes,(305) 585-1111,25.790603150188,-80.214982926096
+Florida,FL,Miami-Dade,3100 SW 62nd Ave,Miami,33155,6390625,Nicklaus Children's Hospital,309,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(305) 666-6511,25.742535280262,-80.295212352403
+Florida,FL,Miami-Dade,20900 Biscayne Blvd,Miami,33180,6390282,Aventura Hospital and Medical Center,407,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(305) 682-7000,25.969111066294,-80.144545972712
+Florida,FL,Miami-Dade,9333 SW 152nd St,Palmetto Bay,33157,6390560,Jackson South Community Hospital,192,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(305) 251-2500,25.62944586,-80.32143144
+Florida,FL,Okaloosa,1000 Mar-Walt Dr,Fort Walton Beach,32547,6390253,Fort Walton Beach Medical Center,267,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(850) 862-1111,30.453208776396,-86.632165961073
+Florida,FL,Orange,52 W Underwood St,Orlando,32806,6390695,Orlando Regional Medical Center/Arnold Palmer Hospital for Children (Warden Burn Center),808,10,1,1,1,NA,Yes,1,NA,1,NA,Yes,Yes,Yes,(407) 841-5111,28.526832364627,-81.378011960706
+Florida,FL,Osceola,700 W Oak St,Kissimmee,34741,6390440,Osceola Regional Medical Center,414,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(407) 846-2266,28.300847053556,-81.410961486655
+Florida,FL,Palm Beach,5352 Linton Blvd,Delray Beach,33484,6390081,Delray Medical Center,523,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(561) 498-4440,26.439251653177,-80.127370622802
+Florida,FL,Palm Beach,901 45th St,Mangonia Park,33407,6391140,St. Mary's Medical Center,460,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(561) 844-6300,26.753172382904,-80.062657331818
+Florida,FL,Pasco,14000 Fivay Rd,Hudson,34667,6390385,Regional Medical Center Bayonet Point,290,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(727) 869-5400,28.359609602069,-82.688526436083
+Florida,FL,Pinellas,701 6th St South,St Petersburg,33701,6390930,Bayfront Health St. Petersburg,480,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(727) 823-1234,27.763477004425,-82.641766251489
+Florida,FL,Pinellas,501 6th Ave South,St Petersburg,33701,6390900,Johns Hopkins All Children's Hospital,259,NA,NA,1,NA,NA,No,NA,NA,NA,1,NA,Yes,NA,(727) 897-4926,27.764330346686,-82.640232301736
+Florida,FL,Polk,1324 Lakeland Hills Blvd,Lakeland,33805,6390470,Lakeland Regional Medical Center,864,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(863) 284-1853,28.061219689072,-81.953311457977
+Florida,FL,Sarasota,1700 S Tamiami Trail,Sarasota,34239,6390052,Sarasota Memorial Health Care System,839,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(941) 917-9000,27.31820419477,-82.529741026806
+Florida,FL,Seminole,1401 W Seminole Blvd,Sanford,32771,6390955,Central Florida Regional Hospital,221,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(407) 321-4500,28.816150461339,-81.283709473645
+Florida,FL,St. Lucie,1700 S 23rd St,Fort Pierce,34950,6390048,Lawnwood Regional Medical Center,398,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(772) 461-4000,27.43009002184,-80.347336724556
+Florida,FL,Volusia,303 N Clyde Morris Blvd,Daytona Beach,32114,6390056,Halifax Health Medical Center,563,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(386) 425-4000,29.199500150816,-81.054695321211
+Florida,FL,Duval,3625 University Blvd S,Jacksonville,32216,6390409,Florida Memorial Hospital (Jacksonville),433,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(904) 702-6111,30.287400048791,-81.602361277932
+Georgia,GA,Clarke,1199 Prince Ave,Athens,30606,6380040,Piedmont Athens Regional Medical Center,360,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(706) 475-7000,33.962385079578,-83.398343756824
+Georgia,GA,Chatham,303 Parkway Drive Northeast,Atlanta,30312,6380110,WellStar Atlanta Medical Center,762,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(404) 265-4000,33.763139020148,-84.37397395054
+Georgia,GA,DeKalb,1405 Clifton Rd,Atlanta,30322,6380140,Children's Healthcare of Atlanta at Egleston,295,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(404) 785-5437,33.795204707156,-84.321163605857
+Georgia,GA,Fulton,80 Jesse Hill Jr Dr SE,Atlanta,30303,6380130,Grady Memorial Hospital (Grady Burn Center),961,NA,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,Yes,(404) 616-1000,33.754210807515,-84.380395399389
+Georgia,GA,Fulton,1001 Johnson Ferry Rd,Atlanta,30342,6380490,Children's Healthcare of Atlanta at Scottish Rite,273,NA,NA,1,NA,NA,No,NA,NA,NA,1,NA,Yes,NA,(404) 256-5252,33.90781563884,-84.354913610629
+Georgia,GA,Richmond,1120 15th St,Augusta,30912,6380254,Augusta University Medical Center,520,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(706) 721-2273,33.470986251696,-81.991566846354
+Georgia,GA,Richmond,3651 Wheeler Rd,Augusta,30909,6380265,Doctors Hospital of Augusta (Joseph M. Still Burn Center),354,99,1,NA,1,1,Yes,NA,1,NA,NA,Yes,Yes,Yes,(706) 651-3232,33.482722274457,-82.092763636709
+Georgia,GA,Cobb,3950 Austell Rd,Austell,30106,6380285,Joseph M. Still Burn Center at WellStar Cobb Hospital,382,30,NA,NA,1,1,NA,NA,NA,NA,NA,No,NA,No,(470) 732-7060,33.85823790358,-84.600561197622
+Georgia,GA,Muscogee,710 Center St,Columbus,31904,6380430,Piedmont Columbus Regional Midtown,583,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(706) 571-1000,32.481333166278,-84.983088673957
+Georgia,GA,Hall,743 Spring St,Gainesville,30501,6380019,Northeast Georgia Medical Center,887,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(770) 219-3553,34.302374147456,-83.818199959738
+Georgia,GA,Gwinnett,1000 Medical Center Blvd,Lawrenceville,30046,6380325,Northside Hospital - Gwinnett,388,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(678) 312-1000,33.961983833333335,-84.0181609
+Georgia,GA,Bibb,777 Hemlock St,Macon,31201,6380730,Atrium Health Navicent The Medical Center,637,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(478) 633-1000,32.833119615795,-83.636290487022
+Georgia,GA,Cobb,677 Church St,Marietta,30060,6380775,WellStar Kennestone Hospital,633,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(770) 793-5000,33.968680879658,-84.550305519637
+Georgia,GA,Floyd,304 Turner McCall Blvd,Rome,30165,6380950,Atrium Health Floyd,304,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(706) 509-5000,34.260352831473,-85.178957927406
+Georgia,GA,Fulton,3000 Hospital Blvd,Roswell,30076,6380995,WellStar North Fulton Hospital,202,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(770) 751-2500,34.062320788891,-84.320422017783
+Georgia,GA,Chatham,4700 Waters Ave,Savannah,31404,6381027,Memorial Health University Medical Center,612,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(912) 350-8000,32.032184665739,-81.09162268514
+Hawaii,HI,Honolulu,1301 Punchbowl St,Honolulu,96813,6950380,The Queen's Medical Center,637,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(808) 691-1000,21.307648434132,-157.855110921781
+Hawaii,HI,Honolulu,1 Jarrett White Rd,Honolulu,96859,6950410,Tripler Army Medical Center,450,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(808) 433-6661,21.356011085979,-157.893896231076
+Hawaii,HI,Honolulu,888 South King St,Honolulu,96813,6950405,Straub Burn Center,159,7,NA,NA,1,1,NA,NA,NA,NA,NA,No,NA,No,(808) 522-3577,21.302535728232,-157.851509729178
+Idaho,ID,Ada,1055 N Curtis Rd,Boise,83706,6820040,Saint Alphonsus Regional Medical Center,387,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(208) 367-2121,43.613801223692,-116.253709614771
+Idaho,ID,Bannock,777 Hospital Way,Pocatello,83201,6820005,Portneuf Medical Center,187,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(208) 239-1000,42.871323204486,-112.418021706114
+Idaho,ID,Idaho Falls,3100 Channing Way,Idaho Falls,83404,6820165,Eastern Idaho Regional Medical Center (Burn Center at EIRMC),318,15,1,NA,1,1,Yes,NA,1,NA,NA,No,Yes,No,(208) 529-6111,43.470187502812,-111.990319050597
+Idaho,ID,Ada,190 E Bannock St,Boise,83712,6820084,St. Luke's Children's Hospital and Regional Medical Center,579,NA,NA,1,NA,NA,Yes,NA,NA,NA,1,NA,Yes,NA,(208) 381-2222,43.612499975583,-116.192697355045
+Illinois,IL,Adams,1005 Broadway St,Quincy,62301,6432710,Blessing Hospital,327,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(217) 223-1200,39.935748515767,-91.399885822648
+Illinois,IL,Champaign,611 W Park St,Urbana,61801,6433070,Carle Foundation Hospital,433,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(217) 383-3311,40.117327190513,-88.214642327924
+Illinois,IL,Cook,2160 S 1st Ave,Maywood,60153,6430841,Loyola University Medical Center (Loyola Burn Center),547,21,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,No,(708) 216-9000,41.865168513864,-87.833456941704
+Illinois,IL,Cook,4440 W 95th St,Oak Lawn,60453,6432413,Advocate Christ Medical Center,788,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(708) 684-8000,41.720316847043,-87.731597930116
+Illinois,IL,Cook,5101 Willow Springs Rd,La Grange,60525,6432055,AMITA Health Adventist Medical Center La Grange,196,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(708) 245-9000,41.7966188,-87.8860193
+Illinois,IL,Cook,701 West North Ave,Melrose Park,60160,6432435,Gottlieb Memorial Hospital,247,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(708) 681-3200,41.908349133616,-87.843273420719
+Illinois,IL,Cook,3249 South Oak Park Ave,Berwyn,60402,6430240,MacNeal Hospital,374,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(708) 783-9100,41.832683599842,-87.792737052895
+Illinois,IL,Cook,1775 Dempster St,Park Ridge,60068,6430405,Advocate Lutheran General Hospital,638,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(847) 723-2210,42.0395241,-87.8501339
+Illinois,IL,Cook,800 West Biesterfield Road,Elk Grove Village,60007,6431613,AMITA Health Alexian Brothers Medical Center,376,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 437-5500,42.003516077225,-88.017266456241
+Illinois,IL,Cook,800 West Central Road,Arlington Heights,60005,6432485,Northwest Community Healthcare,509,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 618-1000,42.066637371154,-87.992858461021
+Illinois,IL,Cook,1555 Barrington Road,Hoffman Estates,60169,6431926,AMITA Health St. Alexius Medical Center Hoffman Estates,318,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 843-2000,42.052036441292,-88.144359916431
+Illinois,IL,Cook,2650 Ridge Avenue,Evanston,60201,6431660,NorthShore Evanston Hospital,374,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(847) 570-2000,42.06600934932,-87.683197273735
+Illinois,IL,Cook,2100 Pfingsten Road,Glenview,60025,6431665,NorthShore Glenbrook Hospital,173,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 657-5800,42.0927017,-87.8535846
+Illinois,IL,Cook,355 Ridge Avenue,Evanston,60202,6431670,AMITA Health Saint Francis Hospital Evanston,197,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(847) 316-4000,42.023267515455,-87.684997918959
+Illinois,IL,Cook,836 West Wellington Ave,Chicago,60657,6430024,Advocate Illinois Masonic Medical Center,397,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(773) 975-1600,41.936363464429,-87.652202398349
+Illinois,IL,Cook,225 East Chicago Avenue,Chicago,60614,6430560,Ann & Robert H. Lurie Children's Hospital of Chicago,364,NA,NA,1,NA,NA,No,NA,NA,1,NA,NA,Yes,NA,(312) 227-4000,41.896693751301,-87.622923905467
+Illinois,IL,Cook,1969 West Ogden Avenue,Chicago,60612,6430600,John H. Stroger Jr. Hospital of Cook County (Sumner L. Koch Burn Center),450,26,1,1,1,1,No,1,NA,1,NA,Yes,Yes,No,(312) 864-6000,41.873908589063,-87.674942628937
+Illinois,IL,Cook,1500 South Fairfield Ave,Chicago,60608,6430930,Mount Sinai Hospital,228,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(773) 542-2000,41.8612109,-87.69391235
+Illinois,IL,Cook,251 East Huron Street,Chicago,60611,6430545,Northwestern Memorial Hospital,894,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(312) 926-2000,41.894944133154,-87.6215156415
+Illinois,IL,Cook,5841 South Maryland Ave,Chicago,60637,6431210,University of Chicago Medical Center (University of Chicago Burn Center),811,14,1,1,1,1,No,1,NA,1,NA,Yes,Yes,No,(773) 702-1000,41.78877397345,-87.604857148474
+Illinois,IL,DuPage,701 Winthrop Ave,Glendale Heights,60139,6431790,AMITA Health Adventist Medical Center GlenOaks,143,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(630) 545-8000,41.914864212234,-88.060285337076
+Illinois,IL,DuPage,120 North Oak St,Hinsdale,60521,6431920,AMITA Health Adventist Medical Center Hinsdale,276,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(630) 856-9000,41.805350488563,-87.920159325627
+Illinois,IL,DuPage,3815 Highland Ave,Downers Grove,60515,6431475,Advocate Good Samaritan Hospital,293,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(630) 275-5900,41.818624778806,-88.010154425912
+Illinois,IL,DuPage,25 N Winfield Rd,Winfield,60190,6430019,Northwestern Medicine Central Dupage Hospital,392,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(630) 933-1600,41.8731919,-88.1558292
+Illinois,IL,DuPage,801 S Washington St,Naperville,60540,6432350,Edward Hospital,371,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(630) 527-3000,41.761372599913,-88.149215431062
+Illinois,IL,DuPage,155 East Brush Hill Rd,Elmhurst,60126,6431620,Elmhurst Memorial Hospital,259,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(331) 221-1000,41.861676378924,-87.935022708854
+Illinois,IL,Jackson,405 W Jackson St,Carbondale,62901,6430327,Memorial Hospital of Carbondale,132,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(618) 549-0721,37.727873263218,-89.220490216831
+Illinois,IL,Kanakee,500 W Court St,Kankakee,60901,6432030,AMITA Health St. Mary's Hospital,182,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(815) 937-2400,41.121197374965,-87.873112880565
+Illinois,IL,Kanakee,350 N Wall Street,Kankakee,60901,6432025,Riverside Medical Center,300,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(815) 933-1671,41.123876049599,-87.882316237128
+Illinois,IL,Kane,1425 North Randall Rd,Elgin,60120,6431610,Advocate Sherman Hospital,255,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 742-9800,42.055037687132,-88.338675277528
+Illinois,IL,Kane,300 Randall Road,Geneva,60134,6431765,Northwestern Medicine Delnor Hospital,159,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(630) 208-3000,41.886689937521,-88.340457729999
+Illinois,IL,Kane,1325 North Highland Ave,Aurora,60506,6430115,AMITA Health Mercy Medical Center,292,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(630) 859-2222,41.785614959542,-88.328799588253
+Illinois,IL,Kane,77 North Airlite Street,Elgin,60120,6431600,AMITA Health Saint Joseph Hospital,184,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 695-3200,42.035518143834,-88.328424268134
+Illinois,IL,Kane,2000 Ogden Avenue,Aurora,60504,6430100,Rush Copley Medical Center,210,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(630) 978-6200,41.727700139556,-88.268586751487
+Illinois,IL,Lake,450 West Highway 22,Barrington,60010,6430160,Advocate Good Shepherd Hospital,210,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 381-0123,42.190582416686,-88.124166702288
+Illinois,IL,Lake,801 South Milwaukee Ave,Libertyville,60048,6432080,Advocate Condell Medical Center,283,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(847) 362-2900,42.274546362041,-87.951676143263
+Illinois,IL,Lake,777 Park Avenue West,Highland Park,60035,6431890,NorthShore Highland Park Hospital,139,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 432-8000,42.188872219984,-87.807835952801
+Illinois,IL,Lake,1000 N Westmoreland Rd,Lake Forest,60045,6432060,Northwestern Medicine Lake Forest Hospital,114,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 234-5600,42.257862115836,-87.864262632914
+Illinois,IL,Lake,1324 North Sheridan Road,Waukegan,60085,6433170,Vista Medical Center East,190,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(847) 360-3000,42.378449261453,-87.831076143706
+Illinois,IL,Macon,2300 N Edward St,Decatur,62526,6431370,Decatur Memorial Hospital,300,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(217) 876-8121,39.865873866418,-88.96081540627
+Illinois,IL,Marris,150 West High St,Morris,60450,6432300,Morris Hospital & Healthcare Centers,89,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(815) 942-2932,41.368983737273,-88.426517904872
+Illinois,IL,McHenry,10400 Haligus Road,Huntley,60142,6430477,Northwestern Medicine Huntley,128,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(815) 344-5000,42.180410832879,-88.403006881748
+Illinois,IL,McHenry,4201 Medical Center Drive,McHenry,60050,6432127,Northwestern Medicine McHenry Hospital,179,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(815) 344-5000,42.31848769444,-88.276948079459
+Illinois,IL,McLean,1304 Franklin Ave,Normal,61761,6430245,Carle BroMenn Medical Center,221,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(309) 454-1400,40.496225477331,-88.991081631662
+Illinois,IL,McLean,2200 E Washington St,Bloomington,61701,6430260,OSF St. Joseph Medical Center,149,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(309) 308-6363,40.480131639415,-88.957033230292
+Illinois,IL,Peoria,530 NE Glen Oak Ave,Peoria,61637,6432620,OSF St. Francis Medical Center/OSF Children's Hospital of Illinois,649,NA,1,1,NA,NA,No,1,NA,1,NA,NA,Yes,NA,(309) 655-2000,40.702117371729,-89.59116554187
+Illinois,IL,Peoria,221 NE Glen Oak Ave,Peoria,61636,6432570,UnityPoint Health - Methodist Hospital,353,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(309) 672-5522,40.69986407507,-89.595254220648
+Illinois,IL,Rock Island,801 Illini Dr,Silvis,61282,6431511,"Genesis Medical Center, Silvis",150,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(309) 281-4000,41.4942552,-90.4189067
+Illinois,IL,Rock Island,2701 17th St,Rock Island,61201,6430016,UnityPoint Health - Trinity Rock Island,327,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(309) 779-5000,41.483400945616,-90.572715341543
+Illinois,IL,Sangamon,701 North 1st St,Springfield,62781,6432950,Memorial Medical Center (Regional Burn Center),493,8,1,NA,1,NA,No,1,NA,NA,NA,No,Yes,No,(217) 788-3000,39.808626060166,-89.654723423885
+Illinois,IL,Sangamon,800 E Carpenter St,Springfield,62769,6432980,St. John's Hospital/St. John's Children's Hospital,457,NA,1,1,NA,NA,No,1,NA,NA,1,NA,Yes,NA,(217) 544-6464,39.807214322163,-89.644792779866
+Illinois,IL,Will,333 North Madison St,Joliet,60435,6431990,Presence St. Joseph Medical Center,485,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(815) 725-7133,41.528017310862,-88.134708400775
+Illinois,IL,Will,1900 Silver Cross Blvd,New Lenox,60451,6432000,Silver Cross Hospital,316,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(815) 300-1100,41.543112163648,-87.986028686575
+Illinois,IL,Will,500 Remington Blvd,Bolingbrook,60440,6430034,AMITA Health Adventist Medical Center Bolingbrook,138,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(630) 312-5000,41.678960233309,-88.084801124871
+Illinois,IL,Winnebago,5666 E State St,Rockford,61108,6432800,OSF Saint Anthony Medical Center (w/ Burn Unit),254,8,1,NA,1,1,Yes,NA,1,NA,NA,No,Yes,No,(815) 226-2000,42.266092932024,-89.005889795672
+Illinois,IL,Winnebago,8201 E Riverside Blvd,Rockford,61114,6430484,Mercyhealth Javon Bea Hospital - Riverside Campus,188,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(815) 971-7000,42.319082437033,-88.962422084975
+Illinois,IL,Winnebago,1401 E State St,Rockford,61104,6432810,SwedishAmerican - A Division of UW Health,357,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(779) 696-4400,42.266877867123,-89.073633711787
+Indiana,IN,Allen,7950 West Jefferson Blvd,Fort Wayne,46804,6420420,Lutheran Hospital (Lutheran Hospital Burn Center),396,8,1,1,1,1,Yes,NA,1,NA,1,No,Yes,NA,(260) 435-7001,41.036738540844,-85.246984867727
+Indiana,IN,Allen,11109 Parkview Plaza Dr,Fort Wayne,46845,6429153,Parkview Regional Medical Center,781,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(260) 266-1000,41.1863059822,-85.099239074255
+Indiana,IN,Marion,2001 West 86th St,Indianapolis,46260,6420715,Ascension St. Vincent Indianapolis Hospital/Peyton Manning Children's Hospital (Burn Center),836,8,1,1,1,1,Yes,1,NA,1,NA,No,Yes,NA,(317) 338-2345,39.911973125425,-86.196443226328
+Indiana,IN,Marion,720 Eskenazi Ave,Indianapolis,46202,6420620,Eskenazi Health (Richard M. Fairbanks Burn Center),315,15,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,NA,(317) 880-0000,39.77811769425,-86.182951084622
+Indiana,IN,Marion,1701 N Senate,Indianapolis,46206,6420660,Indiana University Health Methodist Hospital,802,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(317) 962-2000,39.793181944652,-86.162947411884
+Indiana,IN,Marion,705 Riley Hospital Dr,Indianapolis,46202,6420632,Riley Hospital for Children at Indiana University Health (Burn Program at Riley IU Health),354,10,NA,1,NA,1,Yes,NA,NA,1,NA,Yes,Yes,NA,(317) 274-5000,39.776312733333334,-86.18149393333333
+Indiana,IN,St. Joseph,615 N Michigan St,South Bend,46601,6421290,Memorial Hospital of South Bend,449,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(574) 647-1000,41.683985289669,-86.250585503207
+Indiana,IN,Vanderburgh,3700 Washington Ave,Evansville,47714,6420027,Ascension St. Vincent Evansville,376,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(812) 485-4000,37.96245560626,-87.50534767156
+Indiana,IN,Vanderburgh,600 Mary St,Evansville,47747,6420320,Deaconess Midtown Hospital,350,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(812) 450-5000,37.969629373914,-87.505618472642
+Iowa,IA,Johnson,200 Hawkins Dr,Iowa City,52242,6620765,University of Iowa Hospitals and Clinics/Stead Family Children's Hospital (UI Burn Center),811,17,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,No,(319) 356-1616,41.659477032734,-91.549845697162
+Iowa,IA,Polk,1200 Pleasant St,Des Moines,50309,6620420,UnityPoint Health - Iowa Methodist Medical Center/Blank Children's Hospital,372,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(515) 241-6212,41.590703495784,-93.632377821039
+Iowa,IA,Polk,1111 6th Ave,Des Moines,50314,6620003,MercyOne Des Moines Medical Center,875,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(515) 247-3121,41.59767027805,-93.625591145529
+Iowa,IA,Woodbury,801 5th St,Sioux City,51101,6621275,MercyOne Siouxland Medical Center,238,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(712) 279-2010,42.495322885518,-96.400100900302
+Kansas,KS,Johnson,10500 Quivira Rd,Overland Park,66215,6670775,Overland Park Regional Medical Center,343,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(913) 541-5000,38.938732756495,-94.723603704195
+Kansas,KS,Sedgwick,929 N St. Francis St,Wichita,67214,6671100,Ascension Via Christi St. Francis (Ascension Via Christi Regional Burn Center),613,12,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,NA,(316) 268-5000,37.700183290544,-97.331735804997
+Kansas,KS,Sedgwick,550 N Hillside,Wichita,67214,6671170,Wesley Healthcare Center/Wesley Children's Hospital,760,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(316) 962-2000,37.694583872852,-97.29897357354
+Kansas,KS,Shawnee,1500 SW 10th Ave,Topeka,66604,6671025,Stormont Vail Health,586,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(785) 354-6000,39.051191812705,-95.695688288653
+Kansas,KS,Wyandotte,4000 Cambridge St,Kansas City,66160,6670510,The University of Kansas Hospital (Burnett Burn Center),910,16,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,NA,(913) 588-1227,39.057291439097,-94.608405984798
+Kentucky,KY,Fayette,800 Rose St,Lexington,40536,6510455,University of Kentucky Albert B. Chandler Hospital,945,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(859) 323-5000,38.032831817334,-84.506721276415007
+Kentucky,KY,Jefferson,231 East Chestnut St,Louisville,40202,6510540,Norton Children's Hospital,300,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(502) 629-6000,38.248694612365,-85.755089573277
+Kentucky,KY,Jefferson,530 South Jackson St,Louisville,40202,6510550,UL Hospital (University of Louisville Burn Center),404,16,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,NA,(502) 562-3000,38.249088816635,-85.744985767464
+Kentucky,KY,Pike,911 Bypass Rd,Pikeville,41501,6510860,Pikeville Medical Center,348,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(606) 430-3500,37.4804056,-82.5224752
+Louisiana,LA,Caddo,1541 Kings Hwy,Shreveport,71103,6720776,Ochsner LSU Health Shreveport (LSU Health Burn Center),452,13,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,NA,(318) 626-0000,32.481667961898,-93.761644814631
+Louisiana,LA,East Baton Rouge,5000 Hennessy Blvd,Baton Rouge,70808,6720028,Our Lady of the Lake Regional Medical Center,988,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(225) 765-6565,30.403632166666668,-91.1061827
+Louisiana,LA,East Baton Rouge,8585 Picardy Ave,Baton Rouge,70809,6720042,Baton Rouge General Regional Burn Center,527,8,NA,NA,1,NA,NA,NA,NA,NA,NA,Yes,NA,NA,(225) 763-4000,30.395727139754,-91.102995731429
+Louisiana,LA,Lafayette Parish,1214 Coolidge Blvd,Lafayette,70503,6720340,Ochsner Lafayette General Medical Center,461,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(337) 289-7991,30.202679119257,-92.018429184147
+Louisiana,LA,Lafayette Parish,4801 Ambassador Caffery Pkwy,Lafayette,70508,6720343,Grossman Burn Center at Our Lady of Lourdes Regional Medical Center,6,6,NA,NA,1,1,NA,NA,NA,NA,NA,No,NA,NA,(337) 470-2603,30.150126350895,-92.040497379305
+Louisiana,LA,Orleans Parish,2000 Canal St,New Orleans,70112,NA,University Medical Center New Orleans (UMC Burn Center),446,20,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,NA,(504) 702-3000,29.960816071342,-90.080660008536
+Louisiana,LA,Rapides,211 Fourth St,Alexandria,71301,6720020,Rapides Regional Medical Center - Alexandria,362,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(318) 769-3000,31.314864922194,-92.450148495431
+Louisiana,LA,St. Tammany Parish,95 Judge Tanner Blvd,Covington,70433,6720180,Lakeview Regional Medical Center,167,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(985) 867-3800,30.4111304,-90.0803218
+Louisiana,LA,Tangipahoa Parish,15790 Paul Vega MD Dr,Hammond,70403,6720254,North Oaks Medical Center,330,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(985) 345-2700,30.46597098022,-90.461135977163
+Maine,ME,Cumberland,22 Bramhall St,Portland,04102,6110430,Maine Medical Center (Maine Medical Center Burn Unit),637,6,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,No,(207) 662-0111,43.652656846963,-70.27463605441
+Maine,ME,Penobscot,489 State St,Bangor,04401,6110050,Northern Light Eastern Maine Medical Center,411,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(207) 973-7000,44.809980083212,-68.749456400244
+Maryland,MD,Baltimore City,600 N Wolfe St,Baltimore,21287,6320180,Johns Hopkins Hospital (Johns Hopkins Pediatric Burn Center),1091,NA,1,1,NA,1,No,1,NA,1,NA,Yes,Yes,Yes,(410) 955-5000,39.296923066038,-76.590856781226
+Maryland,MD,Baltimore City,4940 Eastern Ave,Baltimore,21224,6320050,Johns Hopkins Bayview Medical Center (Johns Hopkins Adult Burn Center),420,20,1,NA,1,NA,No,NA,1,NA,NA,Yes,Yes,Yes,(410) 550-0100,39.287196939833,-76.554695204625
+Maryland,MD,Baltimore City,2401 W Belvedere Ave,Baltimore,21215,6320280,Sinai Hospital of Baltimore,483,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(410) 601-9000,39.354859003476,-76.662197488129
+Maryland,MD,Montgomery,8901 Rockville Pike,Bethesda,20889,6320360,Walter Reed National Military Medical Center,244,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,No,NA,(301) 295-4000,39.00231805,-77.0894045875
+Maryland,MD,Montgomery,8600 Old Georgetown Rd,Bethesda,20814,6320350,Suburban Hospital,230,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(301) 896-3100,38.996816879138,-77.109272039294
+Maryland,MD,Prince George's,3001 Hospital Drive,Cheverly,20785,6320610,University of Maryland Capital Region Medical Center,205,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(240) 677-1000,38.9306526,-76.9209679
+Massachusetts,MA,Bristol,101 Page St,New Bedford,02740,6141435,St. Luke's Hospital,360,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(508) 997-1515,42.49395930001,-71.26551956192
+Massachusetts,MA,Hampden,759 Chestnut St,Springfield,01199,6141955,Baystate Medical Center,716,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(413) 794-0000,42.119023347188,-72.604094352769
+Massachusetts,MA,Middlesex,41 Mall Rd,Burlington,01805,6140690,"Lahey Hospital & Medical Center, Burlington",396,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(781) 744-5100,42.520271947576,-71.182774692351
+Massachusetts,MA,Norfolk,55 Fogg Rd,South Weymouth,02190,6141900,South Shore Hospital,408,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(781) 624-8000,42.174794661026,-70.954562613716
+Massachusetts,MA,Suffolk,330 Brookline Ave,Boston,02215,6140013,Beth Israel Deaconess Medical Center,673,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(617) 667-7000,42.339822655609,-71.106232826369
+Massachusetts,MA,Suffolk,300 Longwood Ave,Boston,02115,6140270,Boston Children's Hospital,415,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(617) 355-6000,42.337942313146,-71.105701495477
+Massachusetts,MA,Suffolk,1 Boston Medical Center Pl,Boston,02118,6140010,Boston Medical Center,514,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(617) 638-8000,42.334698967543,-71.07540090299
+Massachusetts,MA,Suffolk,75 Francis St,Boston,02115,6140215,Brigham and Women's Hospital (Burn Center),793,15,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,NA,(617) 732-5500,42.335010253583,-71.106080044543
+Massachusetts,MA,Suffolk,55 Fruit St,Boston,02114,6140430,Massachusetts General Hospital (Sumner M. Redstone Burn Center),999,22,1,1,1,NA,Yes,1,NA,1,NA,Yes,Yes,NA,(617) 726-2000,42.362486002768,-71.069834275504
+Massachusetts,MA,Suffolk,800 Washington St,Boston,02111,6140465,Tufts Medical Center,415,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(617) 636-5000,42.350242609935,-71.063325127963
+Massachusetts,MA,Suffolk,51 Blossom St,Boston,02114,6140581,Shriners Burn Center at Shriners Hospitals for Children-Boston,30,15,NA,NA,NA,1,NA,NA,NA,NA,NA,Yes,NA,NA,(617) 722-3000,42.362780660456004,-71.066861410144
+Michigan,MI,Emmet,416 Connable Ave,Petoskey,49770,6442035,McLaren Northern Michigan,202,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(231) 627-1368,45.373922364589,-84.969188741367
+Michigan,MI,Genesee,1 Genesys Pkwy,Grand Blanc,48439,6440018,Ascension Genesys Hospital,410,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(810) 606-5000,42.892137,-83.6424515
+Michigan,MI,Genesee,1 Hurley Plz,Flint,48503,6441030,Hurley Medical Center/Hurley Children's Hospital (Hurley Medical Center Regional Burn Center),443,15,1,1,1,NA,Yes,1,NA,NA,1,No,Yes,Yes,(810) 262-9000,43.021340061776,-83.704413833774
+Michigan,MI,Grand Traverse,1105 Sixth St,Traverse City,49684,6440013,Munson Medical Center,442,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(231) 935-5000,44.761578258086,-85.6414593821
+Michigan,MI,Ingham,1215 E Michigan Ave,Lansing,48909,6441595,Sparrow Hospital,733,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(517) 364-1000,42.733646012574,-84.53543878916
+Michigan,MI,Jackson,205 N East Ave,Jackson,49201,6441500,Henry Ford Allegiance Health,475,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(517) 205-4800,42.250649614245,-84.393660357778
+Michigan,MI,Kalamazoo,1521 Gull Rd,Kalamazoo,49048,6440017,Ascension Borgess Hospital,356,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(269) 226-7000,42.305610472863,-85.5597988419
+Michigan,MI,Kalamazoo,601 John St,Kalamazoo,49007,6441550,Bronson Methodist Hospital (Bronson Methodist Hospital Burn Center),435,8,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,Yes,(269) 341-7654,42.286154661725,-85.581267522405
+Michigan,MI,Kent,200 Jefferson Ave,Grand Rapids,49503,6441210,Mercy Health Saint Mary's,303,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(616) 685-5000,42.959437300483,-85.664034935767
+Michigan,MI,Kent,100 Michigan Street NE,Grand Rapids,49503,6440021,Spectrum Health - Butterworth Hospital/Helen DeVos Children's Hospital (Spectrum Health Regional Burn Center),1398,8,1,1,1,1,Yes,1,NA,1,NA,No,Yes,Yes,(866) 989-7999,42.970453602185,-85.666460017654
+Michigan,MI,Kent,5900 Byron Center Rd,Wyoming,49519,6441231,Metro Health - University of Michigan Health,208,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(616) 252-7200,42.857256486742,-85.722942017165
+Michigan,MI,Lapeer,1375 N Main St,Lapeer,48446,6441640,McLaren Lapeer Region,222,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(810) 667-5500,43.062095260025004,-83.319375262393
+Michigan,MI,Macomb,15855 Nineteen Mile Rd,Clinton Township,48038,6441830,Henry Ford Macomb Hospital,361,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(586) 263-2300,42.614890915628,-82.960511717461
+Michigan,MI,Macomb,1000 Harrington St,Mount Clemens,48043,6441847,McLaren Macomb Hospital,288,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(586) 493-8000,42.58772895,-82.89743845000001
+Michigan,MI,Marquette,580 W College Avenue,Marquette,49855,6441720,UP Health System-Marquette,307,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(906) 449-3000,46.554703481828,-87.400572643647
+Michigan,MI,Midland,4000 Wellness Dr,Midland,48670,6441785,MidMichigan Medical Center-Midland,324,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(989) 839-3000,43.63719465,-84.26113125
+Michigan,MI,Muskegon,1700 Clinton St,Muskegon,49444,6440024,Mercy Health Muskegon,329,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(231) 726-3511,43.220724545597,-86.242991901304
+Michigan,MI,Oakland,16001 W Nine Mile Rd,Southfield,48075,6440780,"Ascension Providence Hospital, Southfield Campus",563,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(248) 849-3000,42.459159222822,-83.204985663427
+Michigan,MI,Oakland,47601 Grand River Ave,Novi,48374,6440048,"Providence Park Hospital, Novi Campus",238,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,248) 465-4100,42.490033057966,-83.517115962064
+Michigan,MI,Oakland,44201 Dequindre Rd,Troy,48085,6442463,Beaumont Hospital - Troy,530,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(248) 964-5000,42.621034193085,-83.091392525963
+Michigan,MI,Oakland,3601 W 13 Mile Rd,Royal Oak,48073,6442245,Beaumont Hospital - Royal Oak,1098,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(248) 898-5000,42.517697725881,-83.191115133945
+Michigan,MI,Oakland,28050 Grand River Ave,Farmington Hills,48336,6441011,Beaumont Hospital - Farmington Hills,330,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(947) 521-8000,42.443755465219,-83.324854118379
+Michigan,MI,Oakland,50 N Perry St,Pontiac,48342,6442148,McLaren Oakland,318,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(248) 338-5000,42.638504542448,-83.29104690923
+Michigan,MI,Oakland,44405 Woodward Ave,Pontiac,48341,6442140,St. Joseph Mercy Oakland,497,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(248) 858-3000,42.614174722993,-83.27448791925
+Michigan,MI,Saginaw,800 S Washington Ave,Saginaw,48601,6442290,Ascension St. Mary's of Michigan,239,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(989) 907-8000,43.426087601699,-83.941816002168
+Michigan,MI,Saginaw,1447 N Harrison,Saginaw,48602,6440023,Covenant HealthCare,643,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(989) 583-7000,43.428101989293,-83.955624074647
+Michigan,MI,Washtenaw,5301 Mcauley Dr,Ypsilanti,48197,6440087,St. Joseph Mercy Ann Arbor,548,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(734) 712-3456,42.267169443403,-83.651210762308
+Michigan,MI,Washtenaw,1500 E Medical Center Dr,Ann Arbor,48109,6440110,University of Michigan Health System/C.S. Mott Children's Hospital (UM Trauma Burn Center),1107,16,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,Yes,(734) 936-4000,42.281400027614,-83.726782161004
+Michigan,MI,Wayne,22101 Moross Rd,Detroit,48236,6440805,Ascension St. John Hospital,615,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(313) 343-4000,42.419026904143,-82.914926952975
+Michigan,MI,Wayne,5450 Fort St,Trenton,48183,6442455,Beaumont Hospital - Trenton,193,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(734) 671-3800,42.116240829374,-83.211512497362
+Michigan,MI,Wayne,18101 Oakwood Blvd,Dearborn,48124,6440405,Beaumont Hospital - Dearborn,632,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(313) 593-7000,42.29190356177,-83.212052545756
+Michigan,MI,Wayne,3901 Beaubien Blvd,Detroit,48201,6440480,DMC - Children's Hospital of Michigan (Children's Hospital of Michigan Burn Center),227,10,NA,1,NA,1,Yes,NA,NA,1,NA,Yes,Yes,Yes,(313) 745-5437,42.351812811091,-83.053842434801
+Michigan,MI,Wayne,6071 West Outer Dr,Detroit,48235,6440630,DMC - Sinai-Grace Hospital,404,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(313) 966-3300,42.420012166275,-83.181969735842
+Michigan,MI,Wayne,4201 Saint Antoine St,Detroit,48201,6440555,Detroit Receiving Hospital (Detroit Receiving Hospital Burn Center),273,12,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,Yes,(313) 745-3000,42.353966621556,-83.053515659079
+Michigan,MI,Wayne,2799 West Grand Blvd,Detroit,48202,6440650,Henry Ford Hospital,877,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(313) 916-2600,42.366931017945,-83.082686737197
+Michigan,MI,Wayne,36475 Five Mile Rd,Livonia,48154,6441669,St. Mary Mercy Livonia Hospital,304,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(734) 655-4800,42.396536334669,-83.403806022008
+Minnesota,MN,Anoka,4050 Coon Rapids Blvd,Coon Rapids,55433,6610085,Mercy Hospital,271,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(763) 236-6000,45.184953491518,-93.371327705929
+Minnesota,MN,St. Louis,407 E 3rd St,Duluth,55805,6610410,Essentia Health St. Mary's Medical Center,380,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(218) 786-4000,46.792907767638,-92.096434065463
+Minnesota,MN,St. Louis,915 E 1st St,Duluth,55805,6610400,St. Luke's Hospital,257,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(218) 249-5555,46.796388382524,-92.087932454066
+Minnesota,MN,St. Louis,502 E 2nd St,Duluth,55805,6610390,Miller-Dwan Burn Center at Essentia Health Duluth,165,15,NA,NA,1,1,NA,NA,NA,NA,NA,No,NA,No,(218) 727-8762,46.792989880071,-92.094161657004
+Minnesota,MN,Hennepin,2525 Chicago Ave South,Minneapolis,55404,6610449,Children's Hospital and Clinics of Minnesota,429,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(612) 813-6000,44.956847066961,-93.262473356842
+Minnesota,MN,Hennepin,701 Park Ave S,Minneapolis,55415,6610950,Hennepin Healthcare/Hennepin Healthcare Children's Hospital (Hennepin Healthcare Burn Center),484,17,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,No,(612) 873-3000,44.972787374471,-93.262653606228
+Minnesota,MN,Hennepin,420 Delaware St SE,Minneapolis,55455,6610004,University of Minnesota Medical Center,743,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(612) 273-8400,44.972543061746,-93.231927607226993
+Minnesota,MN,Hennepin,3300 Oakdale Ave N,Robbinsdale,55422,6611455,North Memorial Health Hospital,353,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(763) 520-5200,45.01425692222222,-93.32152115555556
+Minnesota,MN,Olmsted,1216 2nd Street SW,Rochester,55902,6610451,"Mayo Clinic Hospital, Saint Mary's Campus",1265,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(507) 255-5123,44.021571799886,-92.481674944948
+Minnesota,MN,Stearns,1406 Sixth Ave N,Saint Cloud,56303,6611540,CentraCare - St. Cloud Hospital,489,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(320) 251-2700,45.575201726701,-94.170270749422
+Minnesota,MN,Ramsey,640 Jackson St,Saint Paul,55101,6611570,Regions Hospital/Gillette Children's Specialty Healthcare (Regions Hospital Burn Center),457,18,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,No,(651) 254-3456,44.954354981178,-93.095353517965
+Mississippi,MS,Forrest,6051 US Highway 49,Hattiesburg,39401,6540315,Forrest General Hospital,547,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(601) 288-7000,31.352739303971,-89.342051856374
+Mississippi,MS,Harrison,4500 13th Street,Gulfport,39501,6540300,Memorial Hospital at Gulfport,328,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(228) 867-4000,30.366974519573,-89.11474713483
+Mississippi,MS,Hinds,2500 North State St,Jackson,39216,6540004,University of Mississippi Medical Center,722,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(601) 984-1000,32.328769488409,-90.175559273059
+Mississippi,MS,Pontotoc,830 South Gloster St,Tupelo,38801,6540810,North Mississippi Medical Center - Tupelo,640,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(662) 377-3000,34.244281701553,-88.71736189154
+Missouri,MO,Boone,1 Hospital Dr,Columbia,65212,6630150,University of Missouri Health System (George D. Peak Memorial Burn & Wound Center),247,21,1,NA,1,1,Yes,1,NA,NA,NA,No,Yes,NA,(573) 882-4141,38.938863285714284,-92.3286326
+Missouri,MO,Buchanan,5325 Faron St,Saint Joseph,64506,6630009,Mosaic Life Care at St. Joseph - Medical Center,352,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(816) 271-6000,39.770190815251,-94.771773078278
+Missouri,MO,Clay,2525 Glenn Hendren Dr,Liberty,64068,6630605,Liberty Hospital,177,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(816) 781-7200,39.276353242503,-94.424905025609
+Missouri,MO,Clay,2800 Clay Edwards Dr,North Kansas City,64116,6630785,North Kansas City Hospital,431,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(816) 691-2000,39.150120145675,-94.550044059618
+Missouri,MO,Greene,3801 S National Ave,Springfield,65807,6631362,Cox Medical Center South,596,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(417) 269-6000,37.143748206057,-93.278034139823
+Missouri,MO,Greene,1235 E Cherokee,Springfield,65804,6631350,Mercy Hospital Springfield (Mercy Burn Center Springfield),886,9,1,NA,1,1,No,1,NA,NA,NA,No,Yes,NA,(417) 820-2000,37.178043487163,-93.275301356624
+Missouri,MO,Jackson,2401 Gillham Rd,Kansas City,64108,6630340,Children's Mercy Kansas City (Children's Mercy Burn Unit),367,13,NA,1,NA,1,Yes,NA,NA,1,NA,No,Yes,NA,(816) 234-3000,39.081926738248,-94.57821392389
+Missouri,MO,Jackson,2316 E Meyer Blvd,Kansas City,64132,6630435,HCA Research Medical Center (The Grossman Burn Center),590,8,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,NA,(816) 276-4000,39.007215370897,-94.558934274541
+Missouri,MO,Jackson,2301 Holmes St,Kansas City,64108,6630380,University Health Truman Medical Center,249,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(816) 404-1380,39.085125038957,-94.575709988654
+Missouri,MO,Jackson,4401 Wornall Rd,Kansas City,64111,6630470,St. Luke's Hospital of Kansas City,422,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(816) 932-3800,39.046468056459,-94.590065111907
+Missouri,MO,Jackson,19600 East 39th St,Independence,64057,6630039,Centerpoint Medical Center,285,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(816)698-7000,39.047725318563,-94.347956161736
+Missouri,MO,Jasper,1102 W 32nd St,Joplin,64804,6630008,Freeman Health System,380,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(417) 347-1111,37.055145325856,-94.524079491753
+Missouri,MO,Jasper,100 Mercy Way,Joplin,64804,6630330,Mercy Hospital Joplin,221,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(417) 781-2727,37.035808895303,-94.51122151984501
+Missouri,MO,St. Louis,12303 DePaul Dr,Bridgeton,63044,6630985,SSM Health DePaul Hospital - St. Louis,523,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(314) 344-6000,38.75320226644,-90.433326809995
+Missouri,MO,St. Louis,10010 Kennerly Rd,Saint Louis,63128,6631160,Mercy Hospital South,542,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(314) 525-1000,38.510505234495,-90.378624576379
+Missouri,MO,St. Louis,1 Barnes Jewish Hospital Plz,Saint Louis,63110,6630930,Barnes-Jewish Hospital (Burn Center),1405,24,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,NA,(314) 747-3000,38.6368389375,-90.2642109125
+Missouri,MO,St. Louis,3635 Vista Ave,Saint Louis,63104,6631020,SSM Health St. Louis University Hospital,356,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(314) 577-8000,38.622602908467,-90.239500730738
+Missouri,MO,St. Louis,1 Childrens Pl,Saint Louis,63110,6631180,St. Louis Children's Hospital (Children's Hospital Burn Center),402,6,NA,1,NA,1,Yes,NA,NA,1,NA,No,Yes,NA,(314) 454-2782,38.637309294641,-90.264800689464
+Missouri,MO,St. Louis,615 S New Ballas Rd,Saint Louis,63141,6631165,Mercy Hospital St. Louis (Mercy Burn Center St. Louis),979,12,1,NA,1,1,No,1,NA,NA,NA,Yes,Yes,NA,(314) 251-6000,38.644598919494,-90.443511394962
+Missouri,MO,St. Louis,1465 S Grand Blvd,Saint Louis,63104,6630945,SSM Cardinal Glennon Children's Hospital,195,NA,NA,1,NA,NA,No,NA,NA,1,NA,NA,Yes,NA,(314) 577-5600,38.621085699668,-90.238506829841
+Montana,MT,Cascade,1101 26th St S,Great Falls,59405,6810003,Benefis Hospitals,530,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(406) 455-5000,47.492250809858,-111.262530138201
+Montana,MT,Missoula,500 W Broadway,Missoula,59802,6810430,Providence St. Patrick Hospital,237,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(406) 543-7271,46.87394115193,-113.999987468112
+Montana,MT,Yellowstone,2800 10th Ave North,Billings,59108,6810020,Billings Clinic,304,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(406) 238-2500,45.790427968222,-108.51404908957
+Montana,MT,Yellowstone,1233 N 30th St,Billings,59101,6810030,SCL Health - St. Vincent Healthcare,286,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(406) 237-7000,45.792949915735,-108.51992272043
+Nebraska,NE,Buffalo,10 E 31st St,Kearney,68847,6660002,CHI Health Good Samaritan,268,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(308) 865-7100,40.706492335008,-99.081426232815
+Nebraska,NE,Douglas,7500 Mercy Rd,Omaha,68124,6660720,CHI Health Creighton University Medical Center - Bergan Mercy,391,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(402) 398-6060,41.237960053267,-96.028790148264
+Nebraska,NE,Douglas,8200 Dodge St,Omaha,68114,6660635,Children's Hospital & Medical Center,145,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(402) 955-5400,41.259740050776,-96.042871230179
+Nebraska,NE,Douglas,4350 Dewey Ave,Omaha,68105,6660005,Nebraska Medicine - Nebraska Medical Center,718,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(402) 552-2000,41.256077047042,-95.976206044304
+Nebraska,NE,Lancaster,2300 South 16th St,Lincoln,68502,6660420,Bryan Medical Center West,640,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(402) 481-1111,40.792788692946,-96.698343570233
+Nebraska,NE,Lancaster,555 S 70th St,Lincoln,68510,6660460,CHI Health St. Elizabeth Regional Burn Center,16,16,NA,NA,1,1,NA,NA,NA,NA,NA,Yes,NA,Yes,(402) 219-7680,40.808011842232,-96.625271330016
+Nebraska,NE,Sioux,4021 Avenue B,Scottsbluff,69361,6660810,Regional West Medical Center,188,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(308) 635-3711,41.885186753207,-103.665702591104
+Nevada,NV,Clark,3186 S Maryland Pkwy,Las Vegas,89109,6880069,Sunrise Hospital and Medical Center (Burn and Reconstructive Center of Sunrise Hospital),701,15,1,NA,1,1,Yes,NA,1,NA,NA,No,Yes,No,(702) 961-5000,36.131946577347,-115.136795731625
+Nevada,NV,Clark,1800 W Charleston Blvd,Las Vegas,89102,6880071,University Medical Center (Lions Burn Center),564,16,1,1,1,1,Yes,1,NA,NA,1,Yes,Yes,No,(702) 383-2000,36.158992015927,-115.16746112928
+Nevada,NV,Washoe,1155 Mill St,Reno,89502,6880130,Renown Regional Medical Center,808,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(775) 982-4100,39.523945515649,-119.794732375318
+New Hampshire,NH,Grafton,1 Medical Center Dr,Lebanon,03756,6120170,Dartmouth-Hitchcock Medical Center,396,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(603) 650-5000,43.675332786666665,-72.27198450666667
+New Hampshire,NH,Merrimack,250 Pleasant St,Concord,03301,6120030,Concord Hospital,295,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(603) 225-2711,43.196056513232,-71.559752431833
+New Hampshire,NH,Rockingham,1 Elliot Way,Manchester,03103,6120240,Elliot Hospital,296,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(603) 669-5300,42.982771371348,-71.434792806452
+New Hampshire,NH,Rockingham,333 Borthwick Ave,Portsmouth,03801,6120001,Portsmouth Regional Hospital,220,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(603) 436-5110,43.063699605846,-70.790736136573
+New Jersey,NJ,Atlantic,1925 Pacific Ave,Atlantic City,08401,6220040,AtlantiCare Regional Medical Center,540,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(609) 345-4000,39.35795913271,-74.433683226706
+New Jersey,NJ,Bergen,30 Prospect Ave,Hackensack,07601,6220340,Hackensack University Medical Center,781,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(551) 996-2000,40.884235304847,-74.057754563776
+New Jersey,NJ,Camden,1 Cooper Plaza,Camden,08103,6220190,Cooper University Health Care,635,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(856) 342-2000,39.940853839241,-75.11577395674
+New Jersey,NJ,Essex,150 Bergen St,Newark,07103,6220785,New Jersey Trauma Center at the University Hospital,518,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(973) 972-4300,40.741373621963,-74.191819343253
+New Jersey,NJ,Essex,94 Old Short Hills Rd,Livingston,07039,6220800,The Burn Center at Cooperman Barnabas Medical Center,12,12,NA,NA,1,1,NA,NA,NA,NA,NA,Yes,NA,Yes,(973) 322-5924,40.76507767594,-74.301962263936
+New Jersey,NJ,Hudson,355 Grand St,Jersey City,07302,6220435,Jersey City Medical Center - RWJBarnabas Health,332,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(201) 885-4750,40.716578523075,-74.049611376228
+New Jersey,NJ,Mercer,750 Brunswick Ave,Trenton,08638,6221500,Capital Health Regional Medical Center,265,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(609) 394-6000,40.235748401673,-74.752830133515
+New Jersey,NJ,Middlesex,1 Robert Wood Johnson Pl,New Brunswick,08901,6220920,Robert Wood Johnson University Hospital,965,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(732) 828-3000,40.495720906414,-74.450347067067
+New Jersey,NJ,Monmouth,1945 Route 33,Neptune,07754,6220740,Jersey Shore University Medical Center,646,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(732) 775-5500,40.207880241747,-74.038288554139
+New Jersey,NJ,Morris,100 Madison Ave,Morristown,07960,6220680,Morristown Medical Center,693,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(973) 971-5000,40.789571,-74.4656846
+New Jersey,NJ,Passaic,703 Main St,Paterson,07503,6221120,St. Joseph's University Medical Center,650,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(973) 754-2000,40.90260266604,-74.166813271914
+New Mexico,NM,Bernalillo,2211 Lomas Blvd NE,Albuquerque,87106,6850037,University of New Mexico Hospital (UNM Regional Burn Center),556,10,1,NA,1,1,Yes,1,NA,NA,NA,No,Yes,No,(505) 272-2111,35.087533717784,-106.616416872478
+New York,NY,Albany,43 New Scotland Ave,Albany,12208,6210030,Albany Medical Center,766,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(518) 262-3474,42.652795789867,-73.780932037131
+New York,NY,Bronx,234 E 149th St,Bronx,10451,6213010,NYC Health + Hospitals / Lincoln Medical & Mental Health Center,347,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(718) 579-5700,40.817595424208,-73.923799149873
+New York,NY,Bronx,1400 Pelham Parkway South,Bronx,10461,6212700,NYC Health + Hospitals / Jacobi Medical Center (Jacobi Burn Center),457,16,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,Yes,(718) 918-5000,40.857447720384,-73.84764511868
+New York,NY,Bronx,4422 Third Ave,Bronx,10457,6210034,St. Barnabas Hospital,422,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(718) 960-9000,40.853567241769,-73.891327356672
+New York,NY,Broome,33-57 Harrison St,Johnson City,13790,6212060,UHS Wilson Medical Center,280,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(607) 763-6000,42.114510295474,-75.959054065104
+New York,NY,Dutchess,241 North Rd,Poughkeepsie,12601,6210295,Mid Hudson Regional Hospital of Westchester Medical Center,243,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(845) 483-5000,41.727997523447,-73.932732295188
+New York,NY,Dutchess,45 Reade Pl,Poughkeepsie,12601,6214140,Vassar Brothers Medical Center,350,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(845) 454-8500,41.694453108144,-73.935305515207
+New York,NY,Erie,462 Grider St,Buffalo,14215,6211070,"Erie County Medical Center (Roger W. Seibel, MD, Burn Treatment Center)",573,8,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,Yes,(716) 898-3000,42.926457555011,-78.829223514588
+New York,NY,Erie,100 High St,Buffalo,14203,6211025,John R. Oishei Children's Hospital,185,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(716) 878-7000,42.900396853484,-78.866755694431
+New York,NY,Kings,1 Brookdale Plaza,Brooklyn,11212,6210440,Brookdale Hospital Medical Center,530,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(718) 240-5000,40.655241724884,-73.912205473149
+New York,NY,Kings,4802 10th Ave,Brooklyn,11219,6210747,Maimonides Medical Center/Maimonides Children's Hospital,711,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(718) 283-6000,40.63943413333333,-73.99836893333334
+New York,NY,Kings,506 6th St,Brooklyn,11215,6210555,NewYork Presbyterian Brooklyn Methodist Hospital,591,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(718) 780-3101,40.668465780924,-73.979709664276
+New York,NY,Kings,451 Clarkson Ave,Brooklyn,11203,6210690,NYC Health + Hospitals / Kings County,627,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(718) 245-3901,40.655771944262,-73.945225608004
+New York,NY,Kings,150 55th St,Brooklyn,11220,6210770,NYU Langone Hospital-Brooklyn,450,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(718) 630-7300,40.646899541107,-74.020965100023
+New York,NY,Monroe,601 Elmwwod Ave,Rochester,14642,6214330,University of Rochester Medical Center/Strong Memorial Hospital (Kessler Burn Center),886,50,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,Yes,(585) 275-8387,43.124314838433,-77.624774427005
+New York,NY,Nassau,1 Health Way,Oceanside,11572,6213735,Mount Sinai South Nassau,455,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(516) 632-3000,40.644195778287994,-73.6348143041045
+New York,NY,Nassau,2201 Hempstead Turnpike,East Meadow,11554,6211810,Nassau University Medical Center (Nassau County Firefighters Burn Center),530,10,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,Yes,(516) 572-0123,40.725297323147,-73.555688804991
+New York,NY,Nassau,26901 76th Ave,New Hyde Park,11040,6211675,Cohen Children's Medical Center,202,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(718) 470-7764,40.752774520147,-73.70750926269
+New York,NY,Nassau,300 Community Dr,Manhasset,11030,6212357,North Shore University Hospital,756,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(516) 562-0100,40.776195413916,-73.702965680507
+New York,NY,Nassau,259 1st St,Mineola,11501,6212450,NYU Langone Hospital-Long Island,591,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(516) 663-0333,40.74165026854,-73.643253656472
+New York,NY,New York,1111 Amsterdam Ave,New York,10025,6213335,Mount Sinai Morningside,495,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(212) 523-4000,40.805859261947,-73.961663540065
+New York,NY,New York,622 W 168th St,New York,10032,6210032,Morgan Stanley Children's Hospital of New York-Presbyterian,269,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(212) 305-2500,40.84128191701,-73.940402444116
+New York,NY,New York,462 First Ave,New York,10016,6212630,NYC Health + Hospitals / Bellevue Hospital,912,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(212) 562-4132,40.739696677918,-73.976402510469
+New York,NY,New York,525 E 68th St,New York,10065,6213510,New York-Presbyterian Hospital/Weill Cornell Medical Center (William Randolph Hearst Burn Center),862,20,1,1,1,1,Yes,1,NA,NA,1,Yes,Yes,Yes,(212) 746-5454,40.764254134268,-73.955379234616
+New York,NY,New York,506 Lenox Ave,New York,10037,6212830,NYC Health + Hospitals / Harlem Hospital (Harlem Burn Center),272,5,1,NA,1,1,Yes,NA,1,NA,NA,No,Yes,Yes,(212) 939-1000,40.814891697234,-73.940196118162
+New York,NY,Onondaga,750 E Adams St,Syracuse,13210,6214885,Upstate University Hospital/Upstate Golisano Children's Hospital (Clark Burn Center),752,6,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,Yes,(315) 464-5540,43.042623087691,-76.139812052316
+New York,NY,Orange,707 East Main St,Middletown,10940,6210041,Garnet Health Medical Center,383,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(845) 333-1000,41.439924041835,-74.367512960961
+New York,NY,Queens,8900 Van Wyck Expressway,Jamaica,11418,6211980,Jamaica Hospital Medical Center,404,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(718) 206-6000,40.701327473153,-73.816350697511
+New York,NY,Queens,5645 Main St,Flushing,11355,6211595,New York-Presbyterian - Queens,535,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(718) 670-2000,40.74751163083,-73.826008500259
+New York,NY,Queens,7901 Broadway,Elmhurst,11373,6213180,NYC Health + Hospitals / Elmhurst,545,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(718) 334-4000,40.7431084,-73.8832617
+New York,NY,Richmond,475 Seaview Ave,Staten Island,10305,6214735,Staten Island University Hospital (Staten Island University Hospital Burn Center),472,10,1,1,1,1,Yes,1,NA,NA,1,No,Yes,Yes,(718) 226-9515,40.583752169868,-74.08643578576
+New York,NY,Richmond,355 Bard Ave,Staten Island,10310,6210025,Richmond University Medical Center,470,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(718) 818-1234,40.635049908843,-74.106531979012
+New York,NY,Suffolk,1000 Montauk Hwy,West Islip,11795,6215295,Good Samaritan Hospital Medical Center,537,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(631) 376-3000,40.695812665145,-73.294614852004
+New York,NY,Suffolk,301 E Main St,Bay Shore,11706,6210280,South Shore University Hospital (SSUH),305,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(631) 968-3000,40.724889862631,-73.241013941334
+New York,NY,Suffolk,101 Nicolls Rd,Stony Brook,11794,6214775,Stony Brook Medicine (Suffolk County Volunteer Firefighters Burn Center),624,8,1,1,1,1,Yes,1,NA,1,NA,No,Yes,Yes,(631) 444-1077,40.915844066666665,-73.11705523333333
+New York,NY,Westchester,100 Woods Rd,Valhalla,10595,6215150,Westchester Medical Center/Maria Fareri Children's Hospital (Trauma Center at Westchester Medical Center),624,10,1,1,1,1,Yes,1,NA,1,NA,No,Yes,Yes,(914) 493-7018,41.085906518146,-73.80345058822
+North Carolina,NC,Buncombe,509 Biltmore Ave,Asheville,28801,6360013,Mission Hospitals,770,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(828) 213-1111,35.578622649007,-82.549454476106
+North Carolina,NC,Durham,2301 Erwin Rd,Durham,27710,6360355,Duke University Hospital,957,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(919) 684-8111,36.008132137992,-78.937378879789
+North Carolina,NC,Forsyth,1 Medical Center Blvd,Winston-Salem,27157,6361700,Wake Forest Baptist Medical Center/Brenner Children's Hospital (Wake Forest Baptist Burn Center),885,24,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,No,(336) 716-2011,36.090221391169,-80.271414776911
+North Carolina,NC,Guilford,1200 N Elm St,Greensboro,27401,6360002,Moses H. Cone Memorial Hospital,628,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(336) 832-7000,36.091027589023,-79.788737928703
+North Carolina,NC,Mecklenburg,1000 Blythe Blvd,Charlotte,28203,6360280,Carolinas Medical Center/Levine Children's Hospital,874,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(704) 355-2000,35.205166768082,-80.840773622418
+North Carolina,NC,New Hanover,2131 South 17th St,Wilmington,28401,6360019,New Hanover Regional Medical Center,800,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(910) 667-7000,34.207526928644,-77.924523132995
+North Carolina,NC,Orange,101 Manning Dr,Chapel Hill,27514,6360260,University of North CarolinaHospitals/North Carolina Children's Hospital (North Carolina Jaycee Burn Center),905,36,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,No,(984) 974-1000,35.903079173959,-79.0503093171
+North Carolina,NC,Pitt,2100 Stantonsburg Rd,Greenville,27835,6360690,Vidant Medical Center/Maynard Children's Hospital,974,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(252) 847-4100,35.605893896058,-77.400915976211
+North Carolina,NC,Wake,3000 New Bern Ave,Raleigh,27610,6360001,"WakeMed Health & Hospitals, Raleigh Campus",567,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(919) 350-8000,35.785823354335,-78.589299660504
+North Dakota,ND,Burleigh,900 E Broadway,Bismarck,58501,6640040,CHI St. Alexius Health Bismarck,286,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,No,Yes,NA,(701) 530-7000,46.806456952381,-100.778449199138
+North Dakota,ND,Burleigh,300 North 7th St,Bismarck,58501,6640020,Sanford Medical Center,242,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,No,Yes,NA,(701) 323-6000,46.806959418826,-100.781648243664
+North Dakota,ND,Cass,3000 32nd Ave South,Fargo,58103,6640003,Essentia Health Fargo,133,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,No,Yes,NA,(701) 364-8000,46.832455617747,-96.826431940857
+North Dakota,ND,Cass,801 Broadway N,Fargo,58104,6640180,Sanford Medical Center Fargo,284,NA,1,1,NA,NA,Yes,1,NA,NA,1,No,Yes,NA,(701) 417-2000,46.884668069131,-96.787717271622
+North Dakota,ND,Grand Forks,1200 S Columbia Rd,Grand Forks,58201,6640001,Altru Health System,257,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,No,Yes,NA,(701) 780-5000,47.910205065395,-97.066538687149
+North Dakota,ND,Ward,1 Burdick Expy,Minot,58701,6640004,Trinity Health,251,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,No,Yes,NA,(701) 857-5000,48.2326380968225,-101.293021236784
+Ohio,OH,Allen,1001 Bellefontaine Ave,Lima,45804,6411540,Lima Memorial Health System,329,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(419) 228-3335,40.735949376086,-84.088157285516
+Ohio,OH,Allen,730 W Market St,Lima,45801,6411560,Mercy Health - St. Rita's Medical Center,425,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(419) 226-9637,40.740108161925,-84.119203206039
+Ohio,OH,Cuyahoga,6780 Mayfield Rd,Mayfield Heights,44124,6410945,Cleveland Clinic Hillcrest Hospital,500,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(440) 312-4500,41.520049613178,-81.43385827205
+Ohio,OH,Cuyahoga,18101 Lorain Ave,Cleveland,44111,6410710,Fairview Hospital,488,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(216) 476-7000,41.450938437436,-81.823448160584
+Ohio,OH,Cuyahoga,2500 MetroHealth Dr,Cleveland,44109,6410655,MetroHealth Medical Center (Burn Care Center at MetroHealth),626,14,1,1,1,1,Yes,1,NA,NA,1,Yes,Yes,Yes,(216) 778-7800,41.462337444205,-81.699030046175
+Ohio,OH,Cuyahoga,2101 Adelbert Rd,Cleveland,44106,6410922,UH Rainbow Babies and Children's Hospital,244,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(216) 844-1000,41.5043587446,-81.606733347723
+Ohio,OH,Cuyahoga,11100 Euclid Ave,Cleveland,44106,6410920,University Hospitals Cleveland Medical Center,1032,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(866) 844-2273,41.506590328946,-81.608004588239
+Ohio,OH,Franklin,111 S Grant Ave,Columbus,43215,6411010,Grant Medical Center,434,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(614) 566-9000,39.961130119976,-82.990718018491
+Ohio,OH,Franklin,700 Children's Dr,Columbus,43205,6410950,Nationwide Children's Hospital (Burn Center at Nationwide Children's Hospital),527,15,NA,1,NA,1,Yes,NA,NA,1,NA,Yes,Yes,Yes,(614) 722-2000,39.952231562082,-82.979595136192
+Ohio,OH,Franklin,410 West 10th Ave,Columbus,43210,6411100,Ohio State University Wexner Medical Center (The Ohio State Comprehensive Burn Center),900,18,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,Yes,(614) 293-8000,39.994459567034,-83.015989156106
+Ohio,OH,Franklin,6001 East Broad Street,Columbus,43213,6418083,Mount Carmel East,233,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(614) 234-6000,39.979250975303,-82.843482539864
+Ohio,OH,Franklin,3535 Olentangy River Rd,Columbus,43214,6411110,OhioHealth Riverside Methodist Hospital,1059,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(614) 566-5000,40.031813579084,-83.031224568678
+Ohio,OH,Hamilton,3333 Burnet Ave,Cincinnati,45229,6410391,Cincinnati Children's Hospital Medical Center,670,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(513) 636-4200,39.141244472964,-84.500436044145
+Ohio,OH,Hamilton,234 Goodman St,Cincinnati,45219,6410435,University of Cincinnati Medical Center (UC Medical Center Burn Center),726,10,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,Yes,(513) 584-1000,39.136826251819,-84.503259471875
+Ohio,OH,Lucas,2213 Cherry St,Toledo,43608,6412170,Mercy St. Vincent Medical Center (Mercy Health Medical Burn Center),332,10,1,1,1,NA,Yes,1,NA,NA,1,No,Yes,Yes,(419) 251-3232,41.668609957007,-83.541912961813
+Ohio,OH,Lucas,2142 N Cove Blvd,Toledo,43606,6412180,ProMedica Toledo Hospital/Russell J. Ebeid Children's Hospital,794,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(419) 291-4000,41.671472522382,-83.594058795479
+Ohio,OH,Mahoning,1044 Belmont Ave,Youngstown,44501,6412440,Mercy Health - St. Elizabeth Youngstown Hospital,224,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(330) 746-7211,41.11521687158,-80.656139674057
+Ohio,OH,Montgomery,1 Childrens Plz,Dayton,45404,6411160,Dayton Children's Hospital (Shriners Children's Ohio Burn Center),155,7,NA,1,NA,1,Yes,NA,NA,1,NA,Yes,Yes,Yes,(937) 641-3000,39.774173937913,-84.16970369391
+Ohio,OH,Montgomery,3535 Southern Blvd,Kettering,45429,6411466,Kettering Health Main Campus,403,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(937) 298-4331,39.698578940865,-84.190529886387
+Ohio,OH,Montgomery,1 Wyoming St,Dayton,45409,6411190,Miami Valley Hospital (Miami Valley Hospital Regional Burn Center),970,8,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,Yes,(937) 208-8000,39.743779712848,-84.187419991756
+Ohio,OH,Richland,335 Glessner Ave,Mansfield,44903,6410016,OhioHealth MedCentral Mansfield Hospital,326,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(419) 526-8000,40.75336579015,-82.527829131345
+Ohio,OH,Stark,2600 6th Street SW,Canton,44710,6410280,Aultman Hospital,1032,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(330) 452-9911,40.796800537864,-81.403577210105
+Ohio,OH,Stark,1320 Mercy Dr NW,Canton,44708,6410290,Mercy Medical Center - Canton,476,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(330) 489-1000,40.812664099411,-81.396958160772
+Ohio,OH,Summit,1 Perkins Sq,Akron,44308,6410055,Akron Children's Hospital (Akron Children's Hospital Burn Center),289,12,NA,1,1,1,Yes,NA,NA,NA,1,Yes,Yes,Yes,(330) 543-1000,41.07968801111111,-81.52625864444444
+Ohio,OH,Summit,1 Akron General Ave,Akron,44307,6410010,Cleveland Clinic Akron General,532,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(330) 344-6000,41.07818426666667,-81.53177623333333
+Ohio,OH,Summit,525 E Market St,Akron,44309,6410030,Summa Akron City Hospital,680,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(330) 375-3000,41.078902895356,-81.501259153272
+Oklahoma,OK,Oklahoma,700 NE 13th St,Oklahoma City,73104,6730024,OU Medical Center,749,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(405) 271-4700,35.482288089048,-97.50278059168
+Oklahoma,OK,Oklahoma,3300 NW Expy,Oklahoma City,73112,6730728,Paul Silvertein Burn Center,20,20,NA,NA,1,NA,NA,NA,NA,NA,NA,No,NA,Yes,(405) 949-3345,35.5294826,-97.5764997
+Oklahoma,OK,Tulsa,1923 S Utica Ave,Tulsa,74104,6731220,Ascension St. John Medical Center (Alexander Burn Center),495,13,1,NA,1,1,Yes,NA,1,NA,NA,No,Yes,Yes,(918) 744-2345,36.13461792004,-95.967152953031
+Oregon,OR,Benton,3600 NW Samaritan Dr,Corvallis,97330,6920110,Good Samaritan Regional Medical Center,188,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(541) 768-5111,44.604621213426,-123.251326068986
+Oregon,OR,Deschutes,2500 NE Neff Rd,Bend,97701,6920070,St. Charles Medical Center Bend,226,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(541) 382-4321,44.065788782196,-121.273794786855
+Oregon,OR,Jackson,2825 E Barnett Rd,Medford,97504,6920280,Asante Rogue Regional Medical Center,378,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(541) 789-7000,42.316537518203,-122.830049005947
+Oregon,OR,Lane,3333 River Bend Dr,Springfield,97477,6920051,Peacehealth Sacred Heart Medical Center at RiverBend,392,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(541) 222-7300,44.081487966221,-123.028430843681
+Oregon,OR,Marion,890 SE Oak St,Salem,97301,6920708,Salem Hospital,454,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(503) 561-5200,44.932973282519,-123.033641062249
+Oregon,OR,Multnomah,2801 N Gantenbein Ave,Portland,97227,6920003,Legacy Emanuel Medical Center/Randall Children's Hospital (Oregon Burn Center),554,16,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,Yes,(503) 413-2200,45.542877498897,-122.66952328974
+Oregon,OR,Multnomah,3181 SW Sam Jackson Park Rd,Portland,97239,6920570,Oregon Health & Science University/Doernbecher Children's Hospital,576,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(503) 494-8311,45.500161779345,-122.684652745667
+Pennsylvania,PA,Allegheny,320 E North Ave,Pittsburgh,15212,6230041,Allegheny General Hospital,576,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(412) 359-3131,40.456122370127,-80.003422684241
+Pennsylvania,PA,Allegheny,1400 Locust St,Pittsburgh,15219,6232510,UPMC Mercy (UPMC Mercy Burn Center),404,9,1,NA,1,NA,No,1,NA,NA,NA,Yes,Yes,NA,(412) 232-8111,40.436459625,-79.98579269999999
+Pennsylvania,PA,Allegheny,200 Lothrop St,Pittsburgh,15213,6230029,UPMC Presbyterian,900,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(412) 647-2345,40.441895700706,-79.960750094731
+Pennsylvania,PA,Allegheny,4401 Penn Avenue,Pittsburgh,15224,6232430,UPMC Children's Hospital of Pittsburgh,296,NA,NA,1,NA,NA,No,NA,NA,1,NA,NA,Yes,NA,(412) 682-8288,40.465936931389,-79.95386096102
+Pennsylvania,PA,Allegheny,2570 Haymaker Rd,Monroeville,15146,6232551,Forbes Hospital,349,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(412) 858-2000,40.42661876585,-79.750816493093
+Pennsylvania,PA,Allegheny,4800 Friendship Ave,Pittsburgh,15224,6232690,West Penn Hospital Burn Center,14,14,NA,NA,1,1,NA,NA,NA,NA,NA,Yes,NA,NA,(412) 578-5120,40.462389973249,-79.946781304796
+Pennsylvania,PA,Berks,420 S 5th Ave,West Reading,19611,6233443,Reading Hospital - Tower Health,714,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(484) 628-8000,40.330455953383,-75.948256628402
+Pennsylvania,PA,Blair,620 Howard Ave,Altoona,16601,6230086,UPMC Altoona,380,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(814) 889-2011,40.521436956959,-78.397987516844
+Pennsylvania,PA,Bradford,1 Guthrie Sq,Sayre,18840,6232970,Guthrie Robert Packer Hospital,254,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(570) 887-4050,41.9805889,-76.5208075
+Pennsylvania,PA,Bucks,1201 Langhorne-Newtown R,Langhorne,19047,6231130,St. Mary Medical Center,374,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(215) 710-2000,40.203349391804,-74.929639235552
+Pennsylvania,PA,Bucks,700 Lawn Ave,Sellersville,18960,6233090,Grand View Health,169,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(215) 453-4000,40.362563311548,-75.324290032524
+Pennsylvania,PA,Cambria,1086 Franklin St,Johnstown,15905,6230052,Conemaugh Memorial Medical Center,537,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(814) 534-9000,40.305886647864,-78.917391138438
+Pennsylvania,PA,Chester,255 W Lancaster Ave,Paoli,19301,6233430,Paoli Hospital,226,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(484) 465-1000,40.0421093493,-75.499784316483
+Pennsylvania,PA,Cumberland,503 N 21st St,Camp Hill,17011,6230297,Penn State Health Holy Spirit Medical Center,307,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(717) 763-2100,40.252519331514,-76.923730320813
+Pennsylvania,PA,Dauphin,500 University Dr,Hershey,17033,6230705,Penn State Milton S. Hershey Medical Center/Penn State Children's Hospital,625,NA,1,1,NA,NA,No,1,NA,1,NA,NA,Yes,NA,(717) 531-6066,40.26352745,-76.674853375
+Pennsylvania,PA,Delaware,1 Medical Center Blvd,Chester,19013,6230400,Crozer-Chester Medical Center (Nathan Speare Regional Burn Treatment Center),300,14,1,NA,1,NA,No,NA,1,NA,NA,Yes,Yes,NA,(610) 447-2000,39.857179785973,-75.366533563489
+Pennsylvania,PA,Erie,201 State St,Erie,16550,6230760,UPMC Hamot,412,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(814) 877-6000,42.133312403362,-80.087720681937
+Pennsylvania,PA,Lackawanna,1800 Mulberry St,Scranton,18510,6232980,Geisinger Community Medical Center,297,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(570) 703-7245,41.400990645349,-75.646428019863
+Pennsylvania,PA,Lancaster,555 N Duke St,Lancaster,17602,6231120,Penn Medicine Lancaster General Hospital,525,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(717) 544-5511,40.04712170929,-76.305298062033
+Pennsylvania,PA,Lehigh,1200 S Cedar Crest Blvd,Allentown,18103,6230013,Lehigh Valley Hospital-Cedar Crest/Lehigh Valley Reilly Children's Hospital (Lehigh Valley Health Network Regional Burn Center),779,18,1,1,1,1,No,1,NA,NA,1,Yes,Yes,NA,(610) 402-8000,40.567147550681,-75.518737274381
+Pennsylvania,PA,Luzerne,1000 E Mountain Dr,Wilkes-Barre,18711,6232725,Geisinger Wyoming Valley Medical Center,291,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(570) 808-7300,41.256885381421,-75.811713320281
+Pennsylvania,PA,Montgomery,1200 Old York Rd,Abington,19001,6230010,Jefferson Abington Health,665,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(215) 481-2000,40.117450870254,-75.120312584426
+Pennsylvania,PA,Montgomery,100 E Lancaster Ave,Wynnewood,19096,6231970,Lankenau Medical Center,331,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(484) 479-2000,39.990264210987,-75.258041545246
+Pennsylvania,PA,Montour,100 North Academy Ave,Danville,17822,6230550,Geisinger Medical Center/ Geisinger Janet Weis Children's Hospital,370,NA,1,1,NA,NA,No,1,NA,NA,1,NA,Yes,NA,(570) 271-7149,40.968387146287,-76.6014114709
+Pennsylvania,PA,Northampton,801 Ostrum St,Bethlehem,18015,6230049,St. Luke's University Hospital - Bethlehem Campus,400,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(484) 526-4000,40.609212407067,-75.392132952146
+Pennsylvania,PA,Northampton,2545 Schoenersville Rd,Bethlehem,18017,6230035,Lehigh Valley Hospital - Muhlenberg,195,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(610) 402-8000,40.646578988557,-75.407180042107
+Pennsylvania,PA,Northampton,1872 St Luke's Blvd,Easton,18045,6230456,St. Luke's Anderson Campus,108,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(866) 785-8537,40.6487711845,-75.290171925297
+Pennsylvania,PA,Philadelphia,5501 Old York Rd,Philadelphia,19141,6231634,Einstein Medical Center Philadelphia,548,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(215) 456-7890,40.0368481,-75.1415887
+Pennsylvania,PA,Philadelphia,3401 N Broad St,Philadelphia,19140,6232300,Temple University Hospital (Temple Burn Center),714,10,1,NA,1,NA,No,1,NA,NA,NA,Yes,Yes,NA,(215) 707-2000,40.004733288938,-75.152148902046
+Pennsylvania,PA,Philadelphia,111 South 11th St,Philadelphia,19107,6230043,Thomas Jefferson University Hospital (Thomas Jefferson University Hospital Burn Center),926,NA,1,NA,1,NA,No,1,NA,NA,NA,No,Yes,NA,(215) 955-6000,39.949674609229,-75.158673630059
+Pennsylvania,PA,Philadelphia,51 N 39th St,Philadelphia,19104,6232170,Penn Presbyterian Medical Center,344,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(215) 662-4000,39.957216653887,-75.19947039462
+Pennsylvania,PA,Philadelphia,3601 A Street,Philadelphia,19134,6232210,St. Christopher's Hospital for Children (Stuart J. Hulnick Burn Center),189,18,NA,1,NA,1,No,NA,NA,1,NA,Yes,Yes,NA,(215) 427-5000,40.006223870779,-75.125270049372
+Pennsylvania,PA,Philadelphia,3401 Civic Center Blvd,Philadelphia,19104,6231730,Children's Hospital of Philadelphia,594,NA,NA,1,NA,NA,No,NA,NA,1,NA,NA,Yes,NA,(215) 590-4678,39.94785990077,-75.193774876682
+Pennsylvania,PA,Philadelphia,10800 Knights Rd,Philadelphia,19114,6230054,Jefferson Torresdale Hospital,258,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(215) 612-4000,40.070988666666665,-74.98262506666667
+Pennsylvania,PA,Williamsport,700 High St,Williamsport,17701,6233500,UPMC Williamsport,224,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(570) 321-1000,41.2471395,-77.0153144
+Pennsylvania,PA,York,1001 S George Sr,York,17403,6233550,WellSpan York Hospital,596,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(717) 851-2345,39.946642407363,-76.720372343425
+Rhode Island,RI,Providence,593 Eddy St,Providence,02903,6150150,Rhode Island Hospital/Hasbro Children's Hospital (Rhode Island Burn Center),719,NA,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,NA,(401) 444-4000,41.810923220052,-71.407246567906
+South Carolina,SC,Charleston,9330 Medical Plaza Dr,Charleston,29406,6370232,HCA Trident Medical Center,407,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(843) 797-7000,32.977463842889,-80.073433662592
+South Carolina,SC,Charleston,169 Ashley Ave,Charleston,29425,6370085,MUSC Health University Medical Center (South Carolina Burn Center at MUSC),865,25,1,NA,1,1,Yes,1,NA,NA,NA,No,Yes,No,(843) 792-2300,32.784956585415,-79.946428192164
+South Carolina,SC,Charleston,10 McClennan Banks Dr,Charleston,29425,6370435,Shawn Jenkins Children's Hospital,250,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(843) 792-1414,32.7826653,-79.9513342
+South Carolina,SC,Florence,555 E Cheves St,Florence,29506,6370009,McLeod Regional Medical Center,517,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(843) 777-2000,34.195959195266,-79.759201502873
+South Carolina,SC,Greenville,701 Grove Rd,Greenville,29605,6370323,Prisma Health Greenville Memorial Hospital,746,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(864) 455-7000,34.821498375586,-82.413654811378
+South Carolina,SC,Horry,809 82nd Pkwy,Myrtle Beach,29572,6370477,Grand Strand Medical Center,371,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(843) 692-1000,33.755253882718,-78.817110890677
+South Carolina,SC,Richland,5 Richland Medical Park Dr,Columbia,29203,6370140,Prisma Health Richland,641,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(803) 434-7000,34.027468525103,-81.032840564237
+South Carolina,SC,Spartanburg,101 E Wood St,Spartanburg,29303,6370610,Spartanburg Medical Center - Church Street Campus,540,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(864) 560-6000,34.968051985265,-81.935868620607
+South Dakota,SD,Meade,353 Fairmont Blvd,Rapid City,57701,6650002,Monument Health Rapid City Hospital,417,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,No,Yes,NA,(605) 755-1000,44.054659216736,-103.210206970916
+South Dakota,SD,Minnehaha,1325 S Cliff Ave,Sioux Falls,57105,6650420,Avera McKennan Hospital and University Health Center,545,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,No,Yes,NA,(605) 322-8000,43.534554993939,-96.711397780188
+South Dakota,SD,Minnehaha,1305 W 18th St,Sioux Falls,57117,6650007,Sanford USD Medical Center,545,NA,1,1,NA,NA,Yes,NA,1,NA,1,No,Yes,NA,(605) 333-1000,43.53661719211,-96.742601670506
+Tennessee,TN,Davidson,3441 Dickerson Pike,Nashville,37207,6521020,TriStar Skyline Medical Center (TriStar Skyline Burn and Reconstruction Center),233,12,1,NA,1,1,Yes,NA,1,NA,NA,No,Yes,No,(615) 769-2000,36.244494538051,-86.756431105799
+Tennessee,TN,Davidson,1211 Medical Center Dr,Nashville,37232,6521060,Vanderbilt University Medical Center/Monroe Carell Jr. Children's Hospital at Vanderbilt (Vanderbilt Burn Center),897,25,1,1,1,1,Yes,1,NA,1,NA,No,Yes,No,(615) 322-5000,36.142654447096,-86.801327373077
+Tennessee,TN,Hamilton,975 E Third St,Chattanooga,37403,6520065,Erlanger Baroness Hospital,680,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(423) 778-7000,35.047833037685,-85.290551228929
+Tennessee,TN,Knox,1924 Alcoa Hwy,Knoxville,37920,6520575,University of Tennessee Medical Center,710,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(865) 305-9000,35.939817194631,-83.948842996776
+Tennessee,TN,Shelby,848 Adams Ave,Memphis,38103,6520775,Le Bonheur Children's Hospital,255,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(901) 287-5437,35.143493605839,-90.031694877939
+Tennessee,TN,Shelby,877 Jefferson Ave,Memphis,38103,6520695,Regional One Health (Firefighters Regional One Burn Center),631,14,1,NA,1,NA,No,1,NA,NA,NA,Yes,Yes,No,(901) 545-7100,35.142569631461,-90.031450628669
+Tennessee,TN,Sullivan,1 Medical Park Blvd,Bristol,37620,6520040,Bristol Regional Medical Center,288,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(423) 844-1121,36.5855299,-82.2565154
+Tennessee,TN,Washington,400 N State of Franklin Rd,Johnson City,37604,6520466,Johnson City Medical Center,445,NA,1,NA,NA,NA,No,1,NA,NA,NA,NA,Yes,NA,(423) 431-6111,36.308592981275,-82.38645804397
+Texas,TX,Bell,2401 S 31st St,Temple,76508,6743413,Baylor Scott & White Medical Center - Temple,636,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(254) 724-2111,31.0786865406,-97.365900190373
+Texas,TX,Bexar,3551 Roger Brooke Dr,Fort Sam Houston,78234,6741380,Brooke Army Medical Center (USAISR Burn Center),425,40,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,No,(210) 916-4141,29.459458575006,-98.417021513339
+Texas,TX,Bexar,4502 Medical Dr,San Antonio,78229,6743106,University Hospital (Pediatric Burn Center),700,NA,1,1,NA,1,Yes,1,NA,1,NA,No,Yes,No,(210) 358-4000,29.509013402093,-98.574037241628
+Texas,TX,Bexar,7700 Floyd Curl Dr,San Antonio,78229,6743122,Burn and Reconstructive Centers of America at Methodist Hospital,811,31,NA,NA,1,1,NA,NA,NA,NA,NA,No,NA,No,(855) 863-9595,29.507371025599,-98.573449055959
+Texas,TX,Brazos,2801 Franciscan Dr,Bryan,77802,6740500,CHI St. Joseph Regional Health Center,310,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(979) 776-3777,30.655582173341,-96.347293981239
+Texas,TX,Cameron,2101 Pease St,Harlingen,78550,6741790,Valley Baptist Medical Center-Harlingen,432,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(956) 389-1100,26.174462584752,-97.671524283974
+Texas,TX,Collin,3901 W 15th St,Plano,75075,6742865,Medical City Plano (Burn and Reconstructive Center),557,15,1,NA,1,1,Yes,1,NA,NA,NA,No,Yes,No,(972) 596-6800,33.019437757021,-96.765763898194
+Texas,TX,Collin,6200 W Parker Rd,Plano,75093,6740945,Texas Health Presbyterian Hospital Plano,366,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(972) 981-8000,33.045074940145,-96.835872005091
+Texas,TX,Dallas,3500 Gaston Ave,Dallas,75246,6740900,Baylor University Medical Center at Dallas,1008,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(214) 820-0111,32.790471757638,-96.780906928327
+Texas,TX,Dallas,1935 Medical District Dr,Dallas,75235,6740935,Children's Medical Center of Dallas,490,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(214) 456-7000,32.808946981912,-96.836127207817
+Texas,TX,Dallas,7777 Forest Ln,Dallas,75230,6741025,Medical City Dallas,899,NA,NA,1,NA,NA,Yes,NA,NA,NA,1,NA,Yes,NA,(972) 566-7000,32.909515243151,-96.772150803179
+Texas,TX,Dallas,1441 N Beckley Ave,Dallas,75203,6741018,Methodist Dallas Medical Center,556,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(214) 947-8181,32.761265426188,-96.823002346296
+Texas,TX,Dallas,5200 Harry Hines Blvd,Dallas,75235,6740950,Parkland Memorial Hospital (Parkland Burn Center),870,30,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,No,(214) 590-8000,32.811586165769,-96.83679116653
+Texas,TX,Dallas,8200 Walnut Hill Ln,Dallas,75231,6741050,Texas Health Presbyterian Hospital of Dallas,888,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(214) 345-6789,32.883199898221,-96.762269021981
+Texas,TX,Denton,3535 S I-35 E,Denton,76210,6741155,Medical City Denton,208,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(940) 384-3535,33.175764237085,-97.092384584
+Texas,TX,El Paso,10301 Gateway Blvd W,El Paso,79925,6741225,Del Sol Medical Center,350,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(915) 595-9000,31.756783598465,-106.351289175096
+Texas,TX,El Paso,4815 Alameda Ave,El Paso,79905,6741240,University Medical Center of El Paso,394,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(915) 544-1200,31.770732178946,-106.434348822359
+Texas,TX,Galveston,301 University Blvd,Galveston,77555,6741615,University of Texas Medical Branch (Blocker Burn Unit),666,6,1,NA,1,NA,Yes,1,NA,NA,NA,Yes,Yes,No,(409) 772-1011,29.310376202323,-94.77453335331
+Texas,TX,Galveston,815 Market St,Galveston,77550,6741605,Shriners Hospital for Children - Galveston Pediatric Burn Center,30,30,NA,NA,NA,1,NA,NA,NA,NA,NA,Yes,NA,No,(409) 770-6600,29.309797475912,-94.776826940893
+Texas,TX,Harris,1504 Ben Taub Loop,Houston,77030,6741932,Ben Taub Hospital - Harris Health System,402,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(713) 873-2000,29.712577940163,-95.393749604192
+Texas,TX,Harris,500 W Medical Center Blvd,Webster,77598,6740149,HCA Houston Healthcare Clear Lake,558,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(281) 332-2511,29.5366787,-95.1325529
+Texas,TX,Harris,6411 Fannin St,Houston,77030,6741890,Memorial Hermann Texas Medical Center (John S. Dunn Burn Center),1004,14,1,1,1,NA,Yes,1,NA,1,NA,Yes,Yes,No,(713) 704-4000,29.715096626711,-95.396526455787
+Texas,TX,Harris,6621 Fannin St,Houston,77030,6742018,Texas Children's Hospital,973,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(832) 824-1000,29.708928080197,-95.40141391825
+Texas,TX,Hays,6001 Kyle Pkwy,Kyle,78640,6740549,Ascension Seton Hays,112,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(512) 504-5000,30.009838419116,-97.85603089912
+Texas,TX,Hidalgo,5501 S McColl Rd,Edinburg,78539,6740232,Doctors Hospital at Renaissance,530,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(956) 362-8677,26.252733180228,-98.204165224939
+Texas,TX,Hidalgo,301 West Expy 83,McAllen,78503,6742460,McAllen Medical Center,441,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(956) 632-4000,26.188090209133,-98.225360476914
+Texas,TX,Lubbock,4015 22nd Pl,Lubbock,79410,6740038,Covenant Children's Hospital,275,NA,NA,1,NA,NA,Yes,NA,NA,NA,1,NA,Yes,NA,(806) 725-0000,33.574050056295,-101.900969210808
+Texas,TX,Lubbock,3615 19th St,Lubbock,79410,6742360,Covenant Medical Center,977,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(806) 725-0000,33.577758055238,-101.892186964131
+Texas,TX,Lubbock,602 Indiana Ave,Lubbock,79408,6742372,University Medical Center (Timothy J. Harnar Burn Center),500,10,1,1,1,1,Yes,1,NA,NA,1,Yes,Yes,No,(806) 775-8200,33.590822271472,-101.88805195827
+Texas,TX,McLennan,100 Hillcrest Medical Blvd,Waco,76712,6743650,Baylor Scott & White Hillcrest Medical Center,236,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(254) 202-2000,31.489108703793,-97.157235079052
+Texas,TX,Montgomery,504 Medical Center Blvd,Conroe,77304,6740117,HCA Houston Healthcare Conroe,342,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(936) 539-1111,30.284521464193,-95.466241790866
+Texas,TX,Montgomery,9250 Pinecroft Ave,The Woodlands,77380,6740744,Memorial Hermann The Woodlands Hospital,397,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(713) 897-2300,30.174240197454,-95.456198633758
+Texas,TX,Nueces,600 Elizabeth St,Corpus Christi,78404,6740760,CHRISTUS Spohn Hospital Corpus Christi Shoreline,557,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(361) 881-3811,27.77749418,-97.39521726
+Texas,TX,Smith,1000 S Beckham Ave,Tyler,75701,6740092,UT Health Tyler,382,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(903) 531-8890,32.338684988377,-95.291828679501
+Texas,TX,Tarrant,1650 W College St,Grapevine,76051,6741739,Baylor Scott & White Medical Center - Grapevine,302,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(817) 481-1588,32.934772300000006,-97.09372185000001
+Texas,TX,Tarrant,801 7th Ave,Fort Worth,76104,6741425,Cook Children's Medical Center,443,NA,NA,1,NA,NA,Yes,NA,NA,NA,1,NA,Yes,NA,(682) 885-4000,32.738426098076,-97.34189929443
+Texas,TX,Tarrant,3301 Matlock Rd,Arlington,76015,6740115,Medical City Arlington,443,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(682) 509-6200,32.692463599999996,-97.1140463
+Texas,TX,Tarrant,1500 South Main St,Fort Worth,76104,6741483,JPS Health Network,573,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(817) 702-1100,32.728139362322,-97.326473687093
+Texas,TX,Tarrant,1301 Pennsylvania Ave,Fort Worth,76104,6741440,Texas Health Harris Methodist Hospital Fort Worth,726,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(817) 250-2000,32.738430293557,-97.338807933753
+Texas,TX,Travis,4900 Mueller Blvd,Austin,78723,6740147,Dell Children's Medical Center of Central Texas,248,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(512) 324-0000,30.301282371372,-97.705834209567
+Texas,TX,Travis,1500 Red River,Austin,78701,6741110,Dell Seton Medical Center at the University of Texas (w/ Burn Center),211,30,1,NA,1,NA,Yes,1,NA,NA,NA,No,Yes,No,(512) 324-7000,30.275646620958,-97.734795647807
+Texas,TX,Travis,901 W Ben White Blvd,Austin,78704,6740095,HCA St. David's South Austin Medical Center,368,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(512) 447-2211,30.227264064509,-97.773545978757
+Texas,TX,Wichita,1600 11th St,Wichita Falls,76301,6740136,United Regional Health Care System,325,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(940) 764-7000,33.902963570654,-98.500426039927
+Texas,TX,Williamson,201 Seton Pkwy,Round Rock,78665,6740412,Ascension Seton Williamson,181,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(512) 324-4000,30.571350217249,-97.653340816252
+Texas,TX,Williamson,2400 Round Rock Ave,Round Rock,78681,6742345,HCA St. David's Round Rock Medical Center,175,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(512) 341-1000,30.509613117701,-97.711769360123
+Texas,TX,Smith,800 E Dawson,Tyler,75701,6740044,CHRISTUS Trinity Mother Frances Hospital - Tyler,94,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(903) 510-7000,32.342287902191,-95.292638640958
+Texas,TX,Nueces,7101 S Padre Island Dr,Corpus Christi,78412,6740071,HCA Corpus Christi Medical Center - Bay Area,152,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(361) 985-1200,27.6931502,-97.344938
+Texas,TX,Harris,710 Cypress Creek Pkwy,Houston,77090,6741895,HCA Houston Healthcare Northwest,271,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(281) 440-1000,30.0206762,-95.4426692
+Utah,UT,Salt Lake,1200 East 3900 South,Salt Lake City,84124,6870290,HCA St. Mark's Hospital,317,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(801) 268-7111,40.686992672703,-111.85705840439
+Utah,UT,Salt Lake,5121 S Cottonwood St,Murray,84107,6870141,Intermountain Medical Center,504,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(801) 507-7000,40.659436560709,-111.893985710137
+Utah,UT,Salt Lake,100 N Mario Capecchi Dr,Salt Lake City,84113,6870280,Primary Children's Hospital,289,NA,NA,1,NA,NA,Yes,NA,NA,1,NA,NA,Yes,NA,(801) 662-1000,40.76457885,-111.8359805
+Utah,UT,Salt Lake,50 Medical Dr N,Salt Lake City,84132,6870315,University of Utah Health (University of Utah Health Burn Center),527,15,1,NA,1,1,Yes,1,NA,NA,NA,Yes,Yes,No,(801) 581-2121,40.768884612099,-111.837491944828
+Utah,UT,Utah,1034 N 500 W,Provo,84604,6870220,Utah Valley Hospital,395,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(801) 357-7850,40.247144786601,-111.667342318558
+Utah,UT,Washington,1380 E Medical Center Dr,St George,84790,6870016,St. George Regional Hospital,284,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(435) 251-1000,37.09992805,-113.55311995
+Utah,UT,Weber,5475 S 500 E,Ogden,84405,6870150,HCA Ogden Regional Medical Center,232,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(801) 479-2111,41.164703525145,-111.9775072623375
+Utah,UT,Weber,4401 Harrison Blvd,Ogden,84403,6870160,McKay-Dee Hospital,321,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(801) 387-2800,41.182750865619,-111.94917718861
+Vermont,VT,Chittenden,111 Colchester Ave,Burlington,05401,6130001,The University of Vermont Medical Center (University of Vermont Burn Center),620,9,1,1,1,NA,Yes,1,NA,NA,1,No,Yes,NA,(802) 847-0000,44.481924097892,-73.193268090723
+Virginia,VA,Arlington,1701 N George Mason Dr,Arlington,22205,6340040,Virginia Hospital Center in Arlington,394,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(703) 558-5000,38.890021160686,-77.12887517888
+Virginia,VA,Charlottesville,1215 Lee St,Charlottesville,22903,6344000,University of Virginia Medical Center,671,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(434) 924-3627,38.032273322222224,-78.4995142111111
+Virginia,VA,Fairfax,1850 Town Center Pkwy,Reston,20190,6340025,Reston Hospital Center,231,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(703) 689-9000,38.961460955323,-77.362875475317
+Virginia,VA,Fairfax,3300 Gallows Rd,Falls Church,22042,6340490,Inova Fairfax Hospital,923,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(703) 776-2274,38.85705156666667,-77.22802515000001
+Virginia,VA,Fredericksburg,1001 Sam Perry Blvd,Fredericksburg,22401,6340290,Mary Washington Hospital,571,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(540) 741-1100,38.309919386349,-77.482233536201
+Virginia,VA,Henrico,1602 Skipwith Rd,Richmond,23229,6340012,Henrico Doctors' Hospital,340,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(804) 289-4500,37.603740702457,-77.537811797967
+Virginia,VA,Lynchburg,1901 Tate Springs Road,Lynchburg,24501,6340013,Centra Lynchburg General Hospital,358,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(434) 200-4700,37.418326534058,-79.169719060017
+Virginia,VA,Newport News,500 J Clyde Morris Blvd,Newport News,23601,6340520,Riverside Regional Medical Center,450,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(757) 594-2000,37.06490578832,-76.484637075243
+Virginia,VA,Norfolk,601 Children's Ln,Norfolk,23507,6340578,Children's Hospital of The King's Daughters,206,NA,NA,1,NA,NA,No,NA,NA,1,NA,NA,Yes,NA,(757) 668-7000,36.861301200407,-76.301710882595
+Virginia,VA,Norfolk,600 Gresham Dr,Norfolk,23507,6340620,Sentara Norfolk General Hospital (Burn Center at Sentara Norfolk General Hospital),525,16,1,NA,1,NA,No,1,NA,NA,NA,NA,Yes,Yes,(757) 388-3000,36.862539533781,-76.304918512181
+Virginia,VA,Richmond City,7101 Jahnke Rd,Richmond,23225,6340009,Chippenham Hospital (Wound Healing Center),466,36,1,NA,1,1,Yes,NA,1,NA,NA,NA,Yes,Yes,(804) 483-0000,37.515744350207,-77.524960960389
+Virginia,VA,Richmond City,1250 E Marshall St,Richmond,23298,6340860,VCU Medical Center (Evans-Haynes Burn Center),820,16,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,Yes,(804) 828-9000,37.539998971711,-77.430160635611
+Virginia,VA,Roanoke City,1906 Belleview Ave,Roanoke,24014,6341040,Carilion Roanoke Memorial Hospital,703,NA,1,1,NA,NA,Yes,1,NA,1,NA,NA,Yes,NA,(540) 981-7000,37.251994839175,-79.942289161169
+Virginia,VA,Winchester,1840 Amherst St,Winchester,22601,6341200,Winchester Medical Center,495,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(540) 536-8000,39.191742780336,-78.191190220146
+Washington,WA,Clark,400 NE Mother Joseph Pl,Vancouver,98664,6911130,PeaceHealth Southwest Medical Center,450,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(360) 514-2000,45.625378336874,-122.581151369052
+Washington,WA,King,325 9th Ave,Seattle,98104,6910610,UW Medicine/Harborview Medical Center (UW Medicine Regional Burn Center at Harborview),413,40,1,1,1,1,No,1,NA,1,NA,Yes,Yes,NA,(206) 744-3000,47.604155991043,-122.323570525852
+Washington,WA,Pierce,9040 Jackson Ave,Joint Base Lewis-McChord,98431,6911030,Madigan Army Medical Center Joint Base Lewis,240,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(253) 968-1110,47.100659681291,-122.559067213408
+Washington,WA,Pierce,315 Martin Luther King Jr Way,Tacoma,98405,6911018,Tacoma Trauma Center,405,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(253) 403-1000,47.26005107199,-122.453465117279
+Washington,WA,Pierce,317 Martin Luther King Jr Way,Tacoma,98403,6911033,MultiCare Mary Bridge Children's Hospital and Health Center,82,NA,NA,1,NA,NA,No,NA,NA,NA,1,NA,Yes,NA,(253) 403-1400,47.260031404015,-122.453460545342
+Washington,WA,Snohomish,1321 Colby Ave,Everett,98201,6910004,Providence Regional Medical Center Everett,491,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(425) 261-2000,48.000059217127,-122.208006815888
+Washington,WA,Spokane,101 W 8th Ave,Spokane,99204,6910980,Providence Sacred Heart Medical Center & Children's Hospital,644,NA,1,1,NA,NA,No,NA,1,NA,1,NA,Yes,NA,(509) 474-3131,47.648757483333334,-117.41284233333333
+Washington,WA,Whatcom,2901 Squalicum Pkwy,Bellingham,98225,6910001,PeaceHealth St. Joseph Medical Center,253,NA,1,NA,NA,NA,No,NA,1,NA,NA,NA,Yes,NA,(360) 734-5400,48.772317694723,-122.47473556319
+West Virginia,WV,Cabell,1340 Hal Greer Blvd,Huntington,25701,6350345,Cabell Huntington Hospital (Cabell Huntington Burn Intensive Care Unit),303,4,1,NA,1,NA,Yes,NA,1,NA,NA,No,Yes,No,(304) 526-2000,38.409990098026,-82.428332292006
+West Virginia,WV,Kanawha,501 Morris St,Charleston,25301,6350120,Charleston Area Medical Center,956,NA,1,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(304) 388-5432,38.347296200145,-81.626034159788
+West Virginia,WV,Cabell,2900 1st Ave,Huntington,25702,6350400,St. Mary's Medical Center - Huntington,393,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(304) 526-1234,38.431473135726,-82.40120413411
+West Virginia,WV,Monongalia,1 Medical Center Dr,Morgantown,26505,6350007,West Virginia University Hospitals (J.W. Ruby Memorial Hospital),690,NA,1,1,NA,NA,Yes,1,NA,NA,1,NA,Yes,NA,(304) 598-4000,39.652235753648,-79.959761392189
+West Virginia,WV,Ohio,1 Medical Park,Wheeling,26003,6350830,Wheeling Hospital,223,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(304) 243-3000,40.066848998676,-80.696005690965
+Wisconsin,WI,Brown,2845 Greenbrier Rd,Green Bay,54311,6450021,Aurora BayCare Medical Center,167,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(920) 288-8000,44.473396031983,-87.941624794023
+Wisconsin,WI,Brown,835 S Van Buren St,Green Bay,54301,6450450,HSHS St. Vincent Hospital,523,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(920) 433-0111,44.501480201239,-88.012776903295
+Wisconsin,WI,Dane,700 S Park St,Madison,53715,6450810,SSM Health St. Mary's Hospital Madison,440,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(608) 251-6100,43.059828847673,-89.400829830278
+Wisconsin,WI,Dane,600 Highland Ave,Madison,53792,6450820,University of Wisconsin Hospitals (UW Burn and Wound Center),471,11,1,1,1,1,Yes,1,NA,1,NA,Yes,Yes,NA,(608) 263-6400,43.077161283563,-89.429171453136
+Wisconsin,WI,Eau Claire,1221 Whipple St,Eau Claire,54703,6450310,Mayo Clinic Health System Eau Claire,304,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(715) 838-3311,44.81402345,-91.51486265
+Wisconsin,WI,La Crosse,1910 South Ave,La Crosse,54601,6450680,Gundersen Lutheran Medical Center,325,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(608) 782-7300,43.795026885962,-91.246775264605
+Wisconsin,WI,Marathon,333 Pine Ridge Blvd,Wausau,54401,6452085,Aspirus Wausau Hospital,321,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(715) 847-2121,44.967375859785,-89.669945795427
+Wisconsin,WI,Milwaukee,9000 W Wisconsin Ave,Milwaukee,53226,6451030,Children's Wisconsin (Children's Wisconsin Burn Program),306,5,1,1,NA,1,Yes,NA,NA,1,NA,No,Yes,NA,(414) 266-2000,43.038579464005,-88.021370534567
+Wisconsin,WI,Milwaukee,9200 W Wisconsin Ave,Milwaukee,53226,6452115,Froedtert Hospital,702,NA,NA,NA,NA,NA,Yes,1,NA,NA,NA,NA,Yes,NA,(414) 805-3000,43.038418269661,-88.031655401845
+Wisconsin,WI,Milwaukee,2301 North Lake Dr,Milwaukee,53211,6451130,Ascension Columbia St. Mary's Hospital Regional Burn Center,273,12,NA,NA,1,1,NA,NA,NA,NA,NA,No,NA,NA,(414) 585-1163,43.060185941605,-87.880454222536
+Wisconsin,WI,Rock,1000 Mineral Point Ave,Janesville,53547,6450015,Mercyhealth Hospital and Trauma Center,240,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(608) 314-3605,42.686796439779,-89.032847466836
+Wisconsin,WI,Waukesha,36500 Aurora Dr,Summit,53066,6450175,Aurora Medical Center Summit,117,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(262) 434-1000,43.065765,-88.46767525
+Wisconsin,WI,Winnebago,130 2nd St,Neenah,54956,6451290,ThedaCare Regional Medical Center - Neenah,150,NA,1,NA,NA,NA,Yes,NA,1,NA,NA,NA,Yes,NA,(920) 729-2155,44.188066225,-88.453886425
+Wisconsin,WI,Wood,611 N Saint Joseph Ave,Marshfield,54449,6450860,Marshfield Medical Center,500,NA,1,1,NA,NA,Yes,NA,1,NA,1,NA,Yes,NA,(715) 387-1713,44.675956957431,-90.179979196994

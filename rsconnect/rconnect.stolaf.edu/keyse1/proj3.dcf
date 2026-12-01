@@ -1,0 +1,13 @@
+name: proj3
+title: Proj3
+username: keyse1
+account: keyse1
+server: rconnect.stolaf.edu
+hostUrl: https://rconnect.stolaf.edu/__api__
+appId: 1552
+appGuid: 8884b27f-694d-4f96-8031-75fcc30e5057
+bundleId: 4842
+url: https://rconnect.stolaf.edu/content/8884b27f-694d-4f96-8031-75fcc30e5057/
+version: 1
+asMultiple: FALSE
+asStatic: TRUE

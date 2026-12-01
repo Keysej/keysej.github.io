@@ -1,0 +1,292 @@
+---
+title: "Burn Care Access Across the U.S."
+subtitle: "Which states have burn centers, and how far patients may have to travel to reach one"
+execute:
+  echo: false
+---
+
+Severe burns need special treatment, and the ABA verifies hospitals that meet burn care standards. However, these centers are not evenly spread across the country. This map shows burn care access across the 48 contiguous states.
+
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(sf)
+library(leaflet)
+library(htmltools)
+library(usmap)  # Census population estimates by state
+```
+
+```{r}
+#| label: load-data
+
+# One row per hospital (trauma and/or burn center)
+burn_raw <- read_csv("burn_data_coords.csv", show_col_types = FALSE)
+
+# One row per simulated injury location, with distance to nearest burn center
+injuries <- read_csv(
+  "injury_to_burn_center_distances.csv",
+  show_col_types = FALSE
+)
+```
+
+```{r}
+#| label: clean-data
+
+# Keep only hospitals that treat burns (adult or pediatric).
+# Missing flags are treated as "no".
+burn_centers <- burn_raw |>
+  filter(coalesce(BURN_ADULT == 1, FALSE) | coalesce(BURN_PEDS == 1, FALSE)) |>
+  mutate(aba_verified = coalesce(ABA_VERIFIED == "Yes", FALSE))
+
+# Summarize to one row per state
+state_burn <- burn_centers |>
+  group_by(STATE) |>
+  summarize(
+    n_centers = n(),
+    n_aba     = sum(aba_verified),
+    burn_beds = sum(BURN_BEDS, na.rm = TRUE)
+  )
+
+# All 48 contiguous states, so states with no burn center are kept
+lower48 <- tibble(state = state.name, abbr = state.abb) |>
+  filter(!abbr %in% c("AK", "HI"))
+
+# Population column name depends on the usmap version (e.g. pop_2022)
+pop_col <- grep("^pop", names(statepop), value = TRUE)[1]
+state_pop <- statepop |>
+  select(abbr, pop = all_of(pop_col))
+
+# Final tidy data set: one row per state
+burn_states <- lower48 |>
+  left_join(state_burn, by = c("abbr" = "STATE")) |>
+  left_join(state_pop, by = "abbr") |>
+  mutate(
+    # states missing from the burn data have zero burn centers
+    across(c(n_centers, n_aba, burn_beds), \(x) replace_na(x, 0)),
+    centers_per_million = n_centers / pop * 1e6,
+    burn_status = case_when(
+      n_aba > 0     ~ "ABA-verified burn center",
+      n_centers > 0 ~ "Burn center, not ABA-verified",
+      TRUE          ~ "No burn center"
+    ),
+    burn_status = factor(
+      burn_status,
+      levels = c(
+        "ABA-verified burn center",
+        "Burn center, not ABA-verified",
+        "No burn center"
+      )
+    )
+  )
+```
+
+
+```{r}
+#| label: checks
+#| include: false
+
+# Checks: 48 states, every state has a population, no burn centers lost
+stopifnot(
+  nrow(burn_states) == 48,
+  !anyNA(burn_states$pop)
+)
+
+# Burn centers outside the contiguous 48 (dropped on purpose)
+burn_centers |>
+  anti_join(lower48, by = c("STATE" = "abbr")) |>
+  count(STATE, name = "burn_centers_dropped")
+
+# How many states fall in each category
+burn_states |>
+  count(burn_status, name = "states")
+```
+
+## Burn centers per million residents
+
+```{r}
+#| label: static-numeric
+#| fig-width: 9
+#| fig-height: 5.5
+#| fig-alt: "Map of the 48 contiguous states shaded by burn centers per million residents."
+
+# State outlines from the maps package; region names are lowercase
+us_states <- map_data("state") |>
+  filter(region != "district of columbia")
+
+static_df <- us_states |>
+  left_join(
+    burn_states |> mutate(region = str_to_lower(state)),
+    by = "region"
+  )
+
+ggplot(static_df, aes(x = long, y = lat, group = group)) +
+  geom_polygon(aes(fill = centers_per_million), color = "white", linewidth = 0.25) +
+  coord_quickmap() +
+  scale_fill_viridis_c(option = "rocket", direction = -1) +
+  labs(
+    title = "Burn Centers per Million Residents",
+    subtitle = "Contiguous U.S. states",
+    fill = "Burn centers\nper million",
+  ) +
+  theme_void() +
+  theme(
+    plot.title = element_text(face = "bold", size = 16),
+    plot.caption = element_text(hjust = 0, color = "grey40")
+  )
+```
+
+**This shows that:** Burn centers are not evenly spread across the U.S. Seven states have no burn centers. Bigger states like California, Texas, and New York have more centers, but when population is considered, they look average. Smaller states like Vermont rank higher with just one center. This shows that having more burn centers doesn't always mean better access, especially for people living in rural areas who may have to travel hours to reach one.
+
+```{r}
+#| label: interactive-numeric
+
+# State shapes for leaflet (same GeoJSON used in class)
+states_sf <- read_sf("https://rstudio.github.io/leaflet/json/us-states.geojson") |>
+  select(name, geometry) |>
+  inner_join(burn_states, by = c("name" = "state"))
+
+stopifnot(nrow(states_sf) == 48)  # every state matched
+
+# Hover labels for each state
+states_sf <- states_sf |>
+  mutate(
+    label = str_glue(
+      "<strong>{name}</strong><br/>",
+      "Burn centers: {n_centers} ({n_aba} ABA-verified)<br/>",
+      "Per million residents: {round(centers_per_million, 2)}<br/>",
+      "Burn beds: {burn_beds}<br/>",
+      "Population: {scales::comma(pop)}"
+    ) |>
+      lapply(HTML)
+  )
+
+# Pop-ups for the sample injury locations
+injuries <- injuries |>
+  mutate(
+    drive = if_else(
+      is.na(road_time_hrs),
+      "not available",
+      paste(round(road_time_hrs, 1), "hrs")
+    ),
+    popup = str_glue(
+      "<strong>Simulated burn injury</strong><br/>",
+      "Nearest center: {nearest_burn_center} ({nearest_center_state})<br/>",
+      "Straight-line distance: {round(straight_line_dist_mi)} mi<br/>",
+      "Estimated drive time: {drive}"
+    )
+  )
+
+pal_num <- colorNumeric("YlOrRd", domain = states_sf$centers_per_million)
+
+leaflet(states_sf) |>
+  setView(lng = -96, lat = 37.8, zoom = 4) |>
+  addProviderTiles(providers$Esri.WorldGrayCanvas) |>
+  addPolygons(
+    fillColor = ~pal_num(centers_per_million),
+    weight = 1,
+    color = "white",
+    fillOpacity = 0.8,
+    highlightOptions = highlightOptions(weight = 3, color = "#444", bringToFront = TRUE),
+    label = ~label,
+    labelOptions = labelOptions(textsize = "13px", direction = "auto")
+  ) |>
+  addCircleMarkers(
+    data = injuries,
+    lng = ~LONGITUDE,
+    lat = ~LATITUDE,
+    radius = 4,
+    color = "#1f4e79",
+    fillOpacity = 0.8,
+    stroke = FALSE,
+    popup = ~popup,
+    group = "Sample injury locations"
+  ) |>
+  addLegend(
+    pal = pal_num,
+    values = ~centers_per_million,
+    title = "Burn centers<br/>per million",
+    position = "bottomright"
+  ) |>
+  addLayersControl(
+    overlayGroups = "Sample injury locations",
+    options = layersControlOptions(collapsed = FALSE)
+  ) 
+```
+
+
+Among the 100 sample injuries, the West has the longest distances to a burn center (median of about 156 miles), while the Northeast has the shortest (about 56 miles). This shows that access to burn centers depends a lot on where people live. Drive times were only available for 56 cases.
+
+## Burn care status by state
+
+```{r}
+#| label: static-categorical
+#| fig-width: 9
+#| fig-height: 5.5
+#| fig-alt: "Map of the 48 contiguous states colored by whether they have an ABA-verified burn center, only non-verified burn centers, or none."
+
+status_colors <- c(
+  "ABA-verified burn center"      = "#2c7fb8",
+  "Burn center, not ABA-verified" = "#fdae61",
+  "No burn center"                = "#d7191c"
+)
+
+ggplot(static_df, aes(x = long, y = lat, group = group)) +
+  geom_polygon(aes(fill = burn_status), color = "white", linewidth = 0.25) +
+  coord_quickmap() +
+  scale_fill_manual(values = status_colors) +
+  labs(
+    title = "Burn Care Status by State",
+    subtitle = "Best level of burn care available within each state",
+    fill = NULL,
+   
+  ) +
+  theme_void() +
+  theme(
+    plot.title = element_text(face = "bold", size = 16),
+    plot.caption = element_text(hjust = 0, color = "grey40"),
+    legend.position = "bottom"
+  )
+```
+
+Out of 48 states, 31 have at least one ABA-verified burn center. Another 10 have burn centers but are not ABA-verified. Seven states have no burn centers at all, meaning patients must travel to another state for specialized care. This is especially difficult in the Northern Plains and West, where travel distances are much longer.
+
+```{r}
+#| label: interactive-categorical
+
+pal_cat <- colorFactor(
+  palette = unname(status_colors),
+  levels = names(status_colors)
+)
+
+states_sf <- states_sf |>
+  mutate(
+    label_cat = str_glue(
+      "<strong>{name}</strong><br/>",
+      "Status: {burn_status}<br/>",
+      "Burn centers: {n_centers}<br/>",
+      "ABA-verified: {n_aba}"
+    ) |>
+      lapply(HTML)
+  )
+
+leaflet(states_sf) |>
+  setView(lng = -96, lat = 37.8, zoom = 4) |>
+  addProviderTiles(providers$Esri.WorldGrayCanvas) |>
+  addPolygons(
+    fillColor = ~pal_cat(burn_status),
+    weight = 1,
+    color = "white",
+    fillOpacity = 0.8,
+    highlightOptions = highlightOptions(weight = 3, color = "#444", bringToFront = TRUE),
+    label = ~label_cat,
+    labelOptions = labelOptions(textsize = "13px", direction = "auto")
+  ) |>
+  addLegend(
+    pal = pal_cat,
+    values = ~burn_status,
+    title = "Burn care status",
+    position = "bottomright"
+  ) 
+```

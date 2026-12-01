@@ -1,0 +1,15 @@
+name: projects2
+title: projects
+username: keyse1
+account: keyse1
+server: rconnect.stolaf.edu
+hostUrl: https://rconnect.stolaf.edu/__api__
+appId: 1551
+appGuid: a485e289-5cbf-44fb-937c-62d640f2ca61
+bundleId: 4841
+url: https://rconnect.stolaf.edu/content/a485e289-5cbf-44fb-937c-62d640f2ca61/
+version: 1
+quarto_version: 1.10.19
+quarto_engines: markdown, knitr
+asMultiple: FALSE
+asStatic: FALSE

@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Check out my latest work",
+    "section": "",
+    "text": "SoundDrop — Real-Time Audio Research Platform\nJun – Aug 2025\n\nWalla Walla, WA\n\nBuilt a full-stack Flask + JavaScript platform enabling real-time audio collaboration and cross-device synchronization\nImplemented automated audio processing pipelines (MP3/WAV conversion, MongoDB archiving, analytics)\nUsed in ongoing HCI research and workshops with 50+ participants\n\nFlask JavaScript MongoDB Audio Processing Real-time Sync HCI\n Website    Source\n\n\n\n\n\nMental Health Data Analytics Dashboard\nJul – Aug 2025\n\nWalla Walla, WA\n\nAnalyzed 50,000+ student health records using Python and Google Colab\nBuilt automated ETL pipelines and demographic visualizations to uncover trends in mental health and academic well-being\nInsights improved outreach targeting by ~35%\n\nPython Google Colab ETL Pipelines Pandas NumPy Matplotlib\n Source\n\n\n\n\n\nPersonal Stress Meter\nJun – Jul 2025\n\nRemote\n\nBuilt a real-time wellness tool using OpenCV and MediaPipe to estimate stress from eye-blink patterns\nImplemented EAR (Eye Aspect Ratio) metrics with live visualization and historical trend tracking\nDesigned with privacy-first principles for biometric data\n\nPython OpenCV MediaPipe Streamlit Computer Vision\n Source\n\n\n\n\n\nNative Plants AI Support\nApr 2025\n\nWalla Walla, WA\n\nDeveloped a GenAI-powered assistant for the Walla Walla Native Plant Society using Next.js and OpenAI API\nIntegrated local plant guides and deployed to Vercel for real-time gardening questions\nIncreased access to drought-tolerant and region-specific plant info by 55%\n\nNext.js OpenAI API JavaScript MUI Vercel\n Website"
+  },
+  {
+    "objectID": "projects.html#ongoing-work",
+    "href": "projects.html#ongoing-work",
+    "title": "Check out my latest work",
+    "section": "Ongoing Work",
+    "text": "Ongoing Work\nAlongside coursework and internships, I experiment with machine learning systems, data pipelines, and competitive modeling to sharpen my applied skills.\n\n\nHMH Heatmap — Burn Care Access Gap (United States)\nMar 2026\n\nAn interactive choropleth map built for the HMH HeatMap Hackathon that visualizes burn care access gaps across all 3,144 US counties. Each county is shaded by road-network distance to the nearest ABA-certified burn center, derived from 136,760 simulated burn injury locations.\nLeaflet Python GeoPandas GitHub Pages\n View Interactive Map"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jimale Keyse",
+    "section": "",
+    "text": "Software Engineer & Data Scientist\nCS @ St. Olaf College · Building SoundDrop · Applied ML & AI Systems\nNorthfield, MN 55057 · jimalekeyse@gmail.com\n\nContact Me GitHub"
+  },
+  {
+    "objectID": "index.html#work-experience",
+    "href": "index.html#work-experience",
+    "title": "Jimale Keyse",
+    "section": "Work Experience",
+    "text": "Work Experience\n\n\nSt. Olaf College Information Security Analyst Northfield, MN\n\n\nSep 2025 – Present\n\n\n\n\nTapay Software Engineering Intern Remote\n\n\nJun – Sep 2025\n\n\n\n\nWhitman College Research Assistant Walla Walla, WA\n\n\nJun – Aug 2025\n\n\n\n\nWhitman Health and Counseling Center Data Intern Walla Walla, WA\n\n\nApr – May 2025\n\n\n\n\nPwC Nonprofit Consulting Extern Remote\n\n\nMay 2025\n\n\n\n\nComputing Research Association UR2PhD Research Training Program Remote\n\n\nApr – May 2025\n\n\n\n\nHeadStarter AI Software Engineering Fellow San Francisco, CA\n\n\nMay – Aug 2024"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Jimale Keyse",
+    "section": "Education",
+    "text": "Education\n\n\nSt. Olaf College B.S., Computer Science, Statistics and Data Science Northfield, MN\n\n\n2025 – 2028\n\n\n\n\nWhitman College B.S., Computer Science and Data Science Walla Walla, WA\n\n\n2024 – 2025\n\n\n\n\nUWC Thailand International School International Baccalaureate (IB) Diploma Phuket, Thailand\n\n\n2022 – 2024\n\n\n\n\nAbaarso School of Science and Technology High School Diploma Hargeisa, Somaliland\n\n\n2020 – 2022"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Jimale Keyse",
+    "section": "Skills",
+    "text": "Skills\nPython Next.js Hugging Face Docker Splunk C++ Flask Pandas AWS Nessus JavaScript React NumPy PostgreSQL Wireshark TypeScript TensorFlow OpenCV MongoDB Stripe API PyTorch MediaPipe BigQuery Firebase"
+  },
+  {
+    "objectID": "maps.html",
+    "href": "maps.html",
+    "title": "Burn Care Access Across the U.S.",
+    "section": "",
+    "text": "Severe burns need special treatment, and the ABA verifies hospitals that meet burn care standards. However, these centers are not evenly spread across the country. This map shows burn care access across the 48 contiguous states."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Jimale Keyse",
+    "section": "",
+    "text": "Software Engineer & Data Scientist\nNorthfield, MN 55057 · jimalekeyse@gmail.com"
+  },
+  {
+    "objectID": "about.html#about",
+    "href": "about.html#about",
+    "title": "Jimale Keyse",
+    "section": "About",
+    "text": "About\nHi, I’m Jimale, a Computer Science, Stat & Data Science student at St. Olaf College with hands-on experience in software engineering, security, and applied ML. I have a strong foundation in data engineering and a passion for machine learning. My goal is to leverage my technical skills to deliver impactful solutions and transition into a machine learning engineering role. Building tech to elevate people."
+  },
+  {
+    "objectID": "about.html#get-in-touch",
+    "href": "about.html#get-in-touch",
+    "title": "Jimale Keyse",
+    "section": "Get in Touch",
+    "text": "Get in Touch\nWant to chat? Reach out at jimalekeyse@gmail.com or connect with me on LinkedIn and GitHub."
+  },
+  {
+    "objectID": "maps.html#burn-centers-per-million-residents",
+    "href": "maps.html#burn-centers-per-million-residents",
+    "title": "Burn Care Access Across the U.S.",
+    "section": "Burn centers per million residents",
+    "text": "Burn centers per million residents\n\n\n\n\n\n\n\n\n\nThis shows that: Burn centers are not evenly spread across the U.S. Seven states have no burn centers. Bigger states like California, Texas, and New York have more centers, but when population is considered, they look average. Smaller states like Vermont rank higher with just one center. This shows that having more burn centers doesn’t always mean better access, especially for people living in rural areas who may have to travel hours to reach one.\n\n\n\n\n\n\nHover over a state for its numbers. Click a blue dot to see the nearest burn center for that simulated injury and how far away it is.\nAmong the 100 sample injuries, the West has the longest distances to a burn center (median of about 156 miles), while the Northeast has the shortest (about 56 miles). This shows that access to burn centers depends a lot on where people live. Drive times were only available for 56 cases."
+  },
+  {
+    "objectID": "maps.html#burn-care-status-by-state",
+    "href": "maps.html#burn-care-status-by-state",
+    "title": "Burn Care Access Across the U.S.",
+    "section": "Burn care status by state",
+    "text": "Burn care status by state\n\n\n\n\n\n\n\n\n\nWhat this shows: Out of 48 states, 31 have at least one ABA-verified burn center. Another 10 have burn centers but are not ABA-verified. Seven states have no burn centers at all, meaning patients must travel to another state for specialized care. This is especially difficult in the Northern Plains and West, where travel distances are much longer."
+  }
+]

@@ -1,0 +1,82 @@
+---
+title: "Check out my latest work"
+subtitle: "From machine learning models to AI-powered applications. Here are some of my favorites."
+toc: false
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.project-card}
+::: {.card-head}
+### SoundDrop — Real-Time Audio Research Platform
+[Jun – Aug 2025]{.date}
+:::
+[Walla Walla, WA]{.muted}
+
+- Built a full-stack Flask + JavaScript platform enabling real-time audio collaboration and cross-device synchronization
+- Implemented automated audio processing pipelines (MP3/WAV conversion, MongoDB archiving, analytics)
+- Used in ongoing HCI research and workshops with 50+ participants
+
+[Flask]{.tag} [JavaScript]{.tag} [MongoDB]{.tag} [Audio Processing]{.tag} [Real-time Sync]{.tag} [HCI]{.tag}
+
+<i class="bi bi-globe"></i> [Website](https://sound-drop-nkps.vercel.app/) &nbsp; <i class="bi bi-github"></i> [Source](https://github.com/Keysej/SoundDrop)
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.project-card}
+::: {.card-head}
+### Mental Health Data Analytics Dashboard
+[Jul – Aug 2025]{.date}
+:::
+[Walla Walla, WA]{.muted}
+
+- Analyzed 50,000+ student health records using Python and Google Colab
+- Built automated ETL pipelines and demographic visualizations to uncover trends in mental health and academic well-being
+- Insights improved outreach targeting by ~35%
+
+[Python]{.tag} [Google Colab]{.tag} [ETL Pipelines]{.tag} [Pandas]{.tag} [NumPy]{.tag} [Matplotlib]{.tag}
+
+<i class="bi bi-github"></i> [Source](https://github.com/Keysej)
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.project-card}
+::: {.card-head}
+### Personal Stress Meter
+[Jun – Jul 2025]{.date}
+:::
+[Remote]{.muted}
+
+- Built a real-time wellness tool using OpenCV and MediaPipe to estimate stress from eye-blink patterns
+- Implemented EAR (Eye Aspect Ratio) metrics with live visualization and historical trend tracking
+- Designed with privacy-first principles for biometric data
+
+[Python]{.tag} [OpenCV]{.tag} [MediaPipe]{.tag} [Streamlit]{.tag} [Computer Vision]{.tag}
+
+<i class="bi bi-github"></i> [Source](https://github.com/Keysej/Personal-Stress-Meter)
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.project-card}
+::: {.card-head}
+### Native Plants AI Support
+[Apr 2025]{.date}
+:::
+[Walla Walla, WA]{.muted}
+
+- Developed a GenAI-powered assistant for the Walla Walla Native Plant Society using Next.js and OpenAI API
+- Integrated local plant guides and deployed to Vercel for real-time gardening questions
+- Increased access to drought-tolerant and region-specific plant info by 55%
+
+[Next.js]{.tag} [OpenAI API]{.tag} [JavaScript]{.tag} [MUI]{.tag} [Vercel]{.tag}
+
+<i class="bi bi-globe"></i> [Website](https://walla-walla-native-plant-support.vercel.app/)
+:::
+:::
+
+:::
+

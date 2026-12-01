@@ -1,0 +1,132 @@
+/*-- scss:defaults --*/
+
+$font-family-sans-serif: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+$font-family-monospace: "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+$headings-font-weight: 700;
+
+/*-- scss:rules --*/
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono&display=swap");
+
+.navbar { font-weight: 500; }
+
+// big, tight headings like the Vercel site
+h1.title {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+}
+h2 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-top: 2.5rem;
+  border-bottom: none;
+}
+
+.lead { font-size: 1.25rem; margin-bottom: 0.2rem; }
+.muted { opacity: 0.6; }
+
+// home page links as pill buttons
+.quarto-about-trestles .about-entity .about-link {
+  border-radius: 10px;
+  padding: 0.4rem 1rem;
+}
+
+// experience / education rows: details left, date right
+.entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid rgba(127, 127, 127, 0.15);
+  line-height: 1.45;
+
+  .entry-date { white-space: nowrap; font-weight: 500; }
+  p { margin: 0; }
+}
+
+// project cards
+.project-card {
+  border: 1px solid rgba(127, 127, 127, 0.45);
+  border-radius: 14px;
+  padding: 1.3rem 1.4rem;
+  height: 100%;
+  margin-bottom: 1rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  }
+
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    h3 { margin: 0; font-size: 1.15rem; font-weight: 600; }
+    .date { white-space: nowrap; opacity: 0.7; font-size: 0.9rem; }
+  }
+
+  ul { margin: 0.6rem 0; padding-left: 1.1rem; }
+}
+
+// skill / tech tags
+.tag {
+  display: inline-block;
+  border: 1px solid rgba(127, 127, 127, 0.5);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  margin: 0.15rem 0.1rem;
+  font-size: 0.85rem;
+}
+
+// home hero (mirrors the Vercel site)
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 2rem 0 1rem;
+
+  .hero-text { flex: 1; }
+  .hero-title {
+    display: block;
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.02;
+    font-size: clamp(2.6rem, 6vw, 4.2rem);
+    margin-bottom: 1rem;
+  }
+  .hero-sub { font-size: 1.35rem; line-height: 1.4; }
+  p { margin-bottom: 0.4rem; }
+
+  .hero-photo {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid rgba(127, 127, 127, 0.4);
+    flex-shrink: 0;
+  }
+  .quarto-figure, figure { margin: 0; }
+}
+
+.hero-buttons { margin-top: 1.2rem; }
+.hero-btn {
+  display: inline-block;
+  padding: 0.55rem 1.2rem;
+  margin: 0.3rem 0.5rem 0.3rem 0;
+  border: 1.5px solid currentColor;
+  border-radius: 10px;
+  font-weight: 500;
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: background 0.15s ease;
+  &:hover { background: rgba(127, 127, 127, 0.2); }
+}
+.hero-btn-plain { border-color: transparent; }
+
+@media (max-width: 700px) {
+  .hero { flex-direction: column-reverse; align-items: flex-start; }
+}

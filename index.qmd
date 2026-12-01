@@ -1,0 +1,150 @@
+---
+pagetitle: "Jimale Keyse"
+toc: false
+---
+
+::: {.hero}
+::: {.hero-text}
+[Software Engineer & Data Scientist]{.hero-title}
+
+[CS @ St. Olaf College · Building SoundDrop · Applied ML & AI Systems]{.hero-sub}
+
+[Northfield, MN 55057 · jimalekeyse@gmail.com]{.muted}
+
+::: {.hero-buttons}
+[Contact Me](mailto:jimalekeyse@gmail.com){.hero-btn .hero-btn-plain}
+[GitHub](https://github.com/Keysej){.hero-btn}
+:::
+:::
+
+![](images/jimale.jpg){.hero-photo fig-alt="Photo of Jimale Keyse"}
+:::
+
+## Work Experience
+
+::: {.entry}
+::: {.entry-main}
+**St. Olaf College**<br>
+Information Security Analyst<br>
+[Northfield, MN]{.muted}
+:::
+::: {.entry-date}
+Sep 2025 – Present
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**Tapay**<br>
+Software Engineering Intern<br>
+[Remote]{.muted}
+:::
+::: {.entry-date}
+Jun – Sep 2025
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**Whitman College**<br>
+Research Assistant<br>
+[Walla Walla, WA]{.muted}
+:::
+::: {.entry-date}
+Jun – Aug 2025
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**Whitman Health and Counseling Center**<br>
+Data Intern<br>
+[Walla Walla, WA]{.muted}
+:::
+::: {.entry-date}
+Apr – May 2025
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**PwC**<br>
+Nonprofit Consulting Extern<br>
+[Remote]{.muted}
+:::
+::: {.entry-date}
+May 2025
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**Computing Research Association**<br>
+UR2PhD Research Training Program<br>
+[Remote]{.muted}
+:::
+::: {.entry-date}
+Apr – May 2025
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**HeadStarter AI**<br>
+Software Engineering Fellow<br>
+[San Francisco, CA]{.muted}
+:::
+::: {.entry-date}
+May – Aug 2024
+:::
+:::
+
+## Education
+
+::: {.entry}
+::: {.entry-main}
+**St. Olaf College**<br>
+B.S., Computer Science, Statistics and Data Science<br>
+[Northfield, MN]{.muted}
+:::
+::: {.entry-date}
+2025 – 2028
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**Whitman College**<br>
+B.S., Computer Science and Data Science<br>
+[Walla Walla, WA]{.muted}
+:::
+::: {.entry-date}
+2024 – 2025
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**UWC Thailand International School**<br>
+International Baccalaureate (IB) Diploma<br>
+[Phuket, Thailand]{.muted}
+:::
+::: {.entry-date}
+2022 – 2024
+:::
+:::
+
+::: {.entry}
+::: {.entry-main}
+**Abaarso School of Science and Technology**<br>
+High School Diploma<br>
+[Hargeisa, Somaliland]{.muted}
+:::
+::: {.entry-date}
+2020 – 2022
+:::
+:::
+
+## Skills
+
+[Python]{.tag} [Next.js]{.tag} [Hugging Face]{.tag} [Docker]{.tag} [Splunk]{.tag} [C++]{.tag} [Flask]{.tag} [Pandas]{.tag} [AWS]{.tag} [Nessus]{.tag} [JavaScript]{.tag} [React]{.tag} [NumPy]{.tag} [PostgreSQL]{.tag} [Wireshark]{.tag} [TypeScript]{.tag} [TensorFlow]{.tag} [OpenCV]{.tag} [MongoDB]{.tag} [Stripe API]{.tag} [PyTorch]{.tag} [MediaPipe]{.tag} [BigQuery]{.tag} [Firebase]{.tag}
